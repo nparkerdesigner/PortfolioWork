@@ -3,272 +3,1112 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f5f2">
-<meta name="description" content="NParkerDesigner — Nicholas Parker, UX/Product Design, usability, software quality, digital systems and data. Based in Waterloo, Ontario.">
-<meta property="og:title" content="Nicholas Parker — Digital Design & Technology">
-<meta property="og:description" content="I make complex digital experiences feel clear, useful and considered.">
+<meta name="theme-color" content="#f5f8fd">
+<meta name="color-scheme" content="light">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Nicholas Parker — Product Designer with a background in Software Quality & Data. Waterloo, Ontario.">
+<meta property="og:title" content="Nicholas Parker — Product Designer">
+<meta property="og:description" content="Designing high-clarity digital products backed by usability data, systems architecture, and QA precision.">
 <meta property="og:type" content="website">
-<title>NParkerDesigner — Nicholas Parker | Digital Design & Technology</title>
+<title>Nicholas Parker — Product Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f5f2;--paper:#fff;--ink:#171816;--muted:#73756f;--line:#dedfd9;--soft:#e9eae4;--accent:#8d967a;--accent-dark:#4f5a43;--radius:22px;--max:1240px;--nav:76px;--shadow:0 24px 70px rgba(20,22,18,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;max-width:100%}::selection{background:#cdd3c2;color:#1c2118}.mono,.eyebrow,.meta,.nav-index{font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.11em;font-size:10px}.wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}.site-header{height:var(--nav);position:sticky;top:0;z-index:50;background:rgba(245,245,242,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(222,223,217,.75)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font:800 17px Manrope,sans-serif;letter-spacing:-.07em}.brand span{color:var(--accent-dark)}.nav-links{display:flex;align-items:center;gap:34px}.nav-links a{font-size:12px;color:#555850;transition:color .2s}.nav-links a:hover,.nav-links a.active{color:var(--ink)}.nav-cta{border:1px solid var(--line);border-radius:99px;padding:11px 17px!important;color:var(--ink)!important}.menu-btn{display:none;border:0;background:none;padding:10px;color:var(--ink)}.hero{padding:104px 0 82px;min-height:660px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:7%}.hero-copy{max-width:650px}.eyebrow{color:var(--muted);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:23px;height:1px;background:var(--accent-dark)}h1,h2,h3,p{margin-top:0}.hero h1{font:600 clamp(56px,7.1vw,100px)/.99 Manrope,sans-serif;letter-spacing:-.085em;margin:27px 0 25px}.hero h1 em{font-style:normal;color:#858c79}.hero-lede{font-size:17px;line-height:1.75;color:#62655e;max-width:510px;margin-bottom:32px}.hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;border-radius:99px;border:1px solid var(--ink);font-size:12px;font-weight:600;transition:transform .25s,background .25s,color .25s,border-color .25s;cursor:pointer}.btn:hover{transform:translateY(-2px)}.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#3d4437;border-color:#3d4437}.btn-light{border-color:var(--line);background:transparent}.btn-light:hover{background:#fff}.arrow{font-size:16px;line-height:0}.hero-visual{position:relative;min-height:480px;display:flex;align-items:center;justify-content:center}.portrait-frame{width:min(100%,440px);aspect-ratio:4/5;border-radius:220px 220px 24px 24px;overflow:hidden;background:#e4e5df;position:relative}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 32%;filter:saturate(.8)}.portrait-caption{position:absolute;bottom:25px;left:25px;color:#fff;text-shadow:0 1px 15px #0008;font-size:11px;letter-spacing:.04em}.float-note{position:absolute;right:-5px;bottom:48px;background:rgba(255,255,255,.91);backdrop-filter:blur(15px);border:1px solid #ffffffb5;border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);font-size:11px;line-height:1.6;color:#5d6159}.float-note strong{display:block;color:var(--ink);font:700 14px Manrope;margin-bottom:2px}.hero-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:11px}.availability{display:flex;align-items:center;gap:9px}.dot{width:7px;height:7px;border-radius:50%;background:#81936e;box-shadow:0 0 0 4px #81936e1c}.section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.section-title{font:600 clamp(38px,5vw,62px)/1.02 Manrope;letter-spacing:-.075em;margin:13px 0 0}.section-intro{max-width:380px;color:var(--muted);font-size:14px;line-height:1.75;margin:0}.work-section{background:#eeefea}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{border:1px solid #d7d9d1;background:transparent;color:#62665d;border-radius:99px;padding:9px 14px;font-size:11px;cursor:pointer;transition:.2s}.filter:hover,.filter.active{background:var(--ink);color:white;border-color:var(--ink)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project-card{background:var(--paper);border:1px solid #e7e8e2;border-radius:var(--radius);overflow:hidden;transition:transform .35s,box-shadow .35s;cursor:pointer;display:flex;flex-direction:column}.project-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.project-media{aspect-ratio:1.58;background:#e6e7e1;overflow:hidden;position:relative}.project-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.project-card:hover .project-media img{transform:scale(1.035)}.project-number{position:absolute;top:17px;left:18px;background:#f5f5f2e8;border-radius:99px;padding:7px 10px;font:10px 'DM Mono';color:#565b51}.project-body{padding:25px 27px 26px;display:flex;flex-direction:column;flex:1}.project-kicker{font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}.project-title-row{display:flex;align-items:center;justify-content:space-between;gap:15px}.project-title{font:700 26px Manrope;letter-spacing:-.06em;margin:0}.project-arrow{width:35px;height:35px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-size:16px;transition:.25s}.project-card:hover .project-arrow{background:var(--ink);color:#fff;border-color:var(--ink);transform:rotate(45deg)}.project-desc{font-size:13px;line-height:1.7;color:var(--muted);max-width:500px;margin:12px 0 20px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:10px;color:#60655b;background:#f0f1ec;border-radius:99px;padding:7px 10px}.about-section{display:grid;grid-template-columns:.85fr 1.15fr;gap:12%;align-items:start}.about-copy h2{font:600 clamp(38px,5vw,60px)/1.04 Manrope;letter-spacing:-.075em;margin:16px 0 26px}.about-copy p{font-size:15px;line-height:1.85;color:#676a63}.about-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:35px}.detail{border-top:1px solid var(--line);padding-top:13px}.detail .mono{color:var(--muted);display:block;margin-bottom:8px}.detail strong{font:600 13px Manrope}.capabilities{border-top:1px solid var(--line)}.capability{display:grid;grid-template-columns:70px 1fr 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}.cap-number{font:11px 'DM Mono';color:var(--muted);padding-top:5px}.capability h3{font:600 21px Manrope;letter-spacing:-.04em;margin:0}.capability p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}.experience-section{background:#eeefea}.timeline{border-top:1px solid #d9dbd3}.timeline-item{display:grid;grid-template-columns:180px 1fr 210px;gap:30px;padding:28px 0;border-bottom:1px solid #d9dbd3}.timeline-date{font:10px 'DM Mono';color:var(--muted);padding-top:6px}.timeline-role{font:600 19px Manrope;letter-spacing:-.04em;margin:0 0 5px}.timeline-org{font-size:12px;color:var(--muted)}.timeline-desc{font-size:12px;line-height:1.75;color:#666a61;margin:0}.timeline-type{text-align:right;font:10px 'DM Mono';color:var(--muted);text-transform:uppercase;letter-spacing:.08em;padding-top:5px}.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.skills-grid .education-card{min-height:170px}.skills-grid .education-card p{font-size:13px;line-height:1.9}.education-card{border:1px solid var(--line);border-radius:18px;padding:26px;background:rgba(255,255,255,.5)}.education-card .mono{color:var(--muted)}.education-card h3{font:600 20px Manrope;letter-spacing:-.04em;margin:15px 0 8px}.education-card p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}.edu-highlights{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.edu-highlights span{font-size:10px;background:#e9ebe4;padding:7px 9px;border-radius:99px}.contact-section{padding:100px 0 70px}.contact-panel{background:#20231e;color:white;border-radius:28px;padding:70px;position:relative;overflow:hidden}.contact-panel:after{content:'';position:absolute;width:440px;height:440px;border:1px solid #ffffff16;border-radius:50%;right:-100px;top:-240px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.contact-panel .eyebrow{color:#aeb3a6}.contact-panel h2{font:600 clamp(44px,6vw,76px)/.98 Manrope;letter-spacing:-.08em;max-width:700px;margin:25px 0}.contact-panel p{color:#b9bdb3;font-size:14px;line-height:1.7;max-width:470px}.contact-panel .btn{background:#f5f5f2;color:#1c1f19;border-color:#f5f5f2;position:relative;z-index:1}.footer{padding:28px 0 35px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px}.footer-links{display:flex;gap:20px}.footer a:hover{color:var(--ink)}
-/* Case study view */
-#caseView{display:none;min-height:80vh}#caseView.visible{display:block}#homeView.hidden{display:none}.case-top{padding:30px 0 0}.back-link{display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-size:11px}.back-link:hover{color:var(--ink)}.case-hero{padding:80px 0 65px;display:grid;grid-template-columns:1fr .65fr;gap:9%;align-items:end}.case-hero h1{font:600 clamp(52px,7vw,90px)/.98 Manrope;letter-spacing:-.085em;margin:18px 0}.case-hero .case-subtitle{font-size:17px;line-height:1.7;color:var(--muted);max-width:570px}.case-meta{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);padding-top:22px}.case-meta span{display:block}.case-meta .mono{color:var(--muted);margin-bottom:7px}.case-meta strong{font:600 12px Manrope}.case-cover{width:100%;aspect-ratio:1.9;object-fit:cover;border-radius:22px;background:#e7e8e2}.case-body{padding:85px 0 110px}.case-content{max-width:850px;margin:auto}.case-section{display:grid;grid-template-columns:210px 1fr;gap:55px;padding:37px 0;border-bottom:1px solid var(--line)}.case-section:first-child{padding-top:0}.case-section .mono{color:var(--muted);padding-top:7px}.case-section h2{font:600 clamp(25px,3vw,34px)/1.15 Manrope;letter-spacing:-.055em;margin:0 0 17px}.case-section p{font-size:14px;line-height:1.85;color:#666a62;margin:0 0 14px}.case-section p:last-child{margin-bottom:0}.case-section ul,.case-section ol{padding-left:20px;margin:13px 0;color:#666a62}.case-section li{font-size:13px;line-height:1.85;padding:2px 0}.case-callout{margin:28px 0;padding:25px 28px;background:#eeefea;border-radius:15px;font:500 18px/1.55 Manrope;letter-spacing:-.03em;color:#34382f}.case-gallery{margin:36px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.case-gallery img{width:100%;border-radius:16px;background:#e8e9e3;object-fit:cover;max-height:480px}.case-gallery img:first-child:last-child{grid-column:1/-1}.case-outcome{background:#eeefea;padding:85px 0}.outcome-inner{max-width:850px;margin:auto}.outcome-inner h2{font:600 42px Manrope;letter-spacing:-.07em;margin:12px 0 25px}.outcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}.outcome-item{background:#fff;border-radius:15px;padding:22px;font-size:13px;line-height:1.7;color:#62665d}.outcome-item strong{display:block;color:var(--ink);font:600 14px Manrope;margin-bottom:7px}.case-nav{display:flex;justify-content:space-between;gap:20px;padding:35px 0;border-top:1px solid var(--line)}.case-nav a{max-width:45%;font:600 18px Manrope;letter-spacing:-.04em}.case-nav small{display:block;font:10px 'DM Mono';color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#20231e;color:#fff;border-radius:99px;padding:12px 18px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:100}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:850px){.wrap{width:min(var(--max),calc(100% - 40px))}.hero{grid-template-columns:1fr  .75fr;gap:4%;padding-top:80px;min-height:560px}.hero h1{font-size:clamp(54px,8vw,76px)}.hero-visual{min-height:370px}.portrait-frame{width:100%}.float-note{right:-10px;bottom:25px}.section{padding:85px 0}.about-section{gap:7%}.timeline-item{grid-template-columns:125px 1fr;gap:18px}.timeline-type{grid-column:2;text-align:left;padding-top:0}.case-section{grid-template-columns:150px 1fr;gap:30px}.contact-panel{padding:55px 40px}}
-@media(max-width:640px){.skills-grid{grid-template-columns:1fr}:root{--nav:66px}.wrap{width:calc(100% - 36px)}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:rgba(245,245,242,.98);backdrop-filter:blur(18px);padding:22px 24px 27px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}.nav-links a:last-child{border:0}.nav-cta{border:0;padding:14px 0!important}.menu-btn{display:block}.hero{display:flex;flex-direction:column;align-items:stretch;padding:70px 0 45px;gap:42px;min-height:0}.hero h1{font-size:clamp(54px,15vw,78px);margin:23px 0}.hero-lede{font-size:15px}.hero-visual{min-height:0;justify-content:center}.portrait-frame{width:76%;max-width:330px;aspect-ratio:4/4.7}.float-note{right:0;bottom:20px}.hero-foot{align-items:flex-start;gap:12px;flex-direction:column}.section{padding:72px 0}.section-head{display:block;margin-bottom:30px}.section-intro{margin-top:18px}.section-title{font-size:46px}.project-grid{grid-template-columns:1fr;gap:15px}.project-body{padding:22px}.project-title{font-size:24px}.about-section{grid-template-columns:1fr;gap:35px}.about-copy h2{font-size:47px}.capability{grid-template-columns:34px 1fr;gap:12px}.capability p{grid-column:2}.timeline-item{grid-template-columns:1fr;gap:8px;padding:22px 0}.timeline-type{grid-column:1}.education-grid{grid-template-columns:1fr}.contact-section{padding:70px 0 35px}.contact-panel{padding:42px 25px;border-radius:22px}.contact-panel h2{font-size:50px}.footer{flex-direction:column}.case-hero{display:block;padding:55px 0 40px}.case-hero h1{font-size:clamp(52px,14vw,76px)}.case-hero .case-subtitle{font-size:15px}.case-meta{margin-top:30px}.case-cover{aspect-ratio:1.25;object-fit:cover}.case-body{padding:55px 0 70px}.case-section{grid-template-columns:1fr;gap:13px;padding:28px 0}.case-section .mono{padding:0}.case-section h2{font-size:28px}.case-section p{font-size:13px}.case-gallery{grid-template-columns:1fr}.case-gallery img{max-height:420px}.case-outcome{padding:60px 0}.outcome-inner h2{font-size:36px}.outcome-grid{grid-template-columns:1fr}.case-nav a{font-size:15px}.case-nav{padding:25px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+:root{--bg:#f5f8fd;--paper:#fff;--ink:#111827;--muted:#52647f;--line:#dce5f0;--blue:#2563eb;--blue-dark:#153a78;--blue-soft:#eaf2ff;--dark:#101a2e;--glass:rgba(255,255,255,.72);--shadow:0 24px 70px rgba(25,48,88,.10);--ease:cubic-bezier(.2,.75,.2,1);--max:1200px;--nav:76px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 18px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img{display:block;max-width:100%}
+::selection{background:#cfe0ff;color:#10213f}
+.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+.mono,.eyebrow,.meta{font:10px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:12px;z-index:100}
+.skip:focus{left:12px}
+.progress{height:2px;position:fixed;top:0;left:0;right:0;z-index:100}
+.progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#1d4ed8,#60a5fa,#b9d5ff)}
 
-/* Premium interaction layer */
-:root{--ease-out:cubic-bezier(.16,1,.3,1);--ease-smooth:cubic-bezier(.22,.68,0,1)}
-.skip-link{position:fixed;z-index:200;top:12px;left:12px;padding:12px 16px;border-radius:999px;background:var(--ink);color:white;transform:translateY(-160%);transition:transform .25s}
-.skip-link:focus{transform:translateY(0)}
-.scroll-progress{height:2px;position:fixed;z-index:100;left:0;right:0;top:0;background:transparent;pointer-events:none}
-.scroll-progress span{display:block;width:0;height:100%;background:#77836a;transform-origin:left;box-shadow:0 0 12px #77836a55}
-.site-header{transition:background .35s,box-shadow .35s,border-color .35s}
-.site-header.scrolled{background:rgba(248,248,245,.94);box-shadow:0 8px 30px rgba(20,22,18,.045);border-color:#d6d8d0}
-.hero{position:relative;isolation:isolate}
-.hero:before{content:"";position:absolute;z-index:-1;width:520px;height:520px;right:2%;top:3%;border-radius:50%;background:radial-gradient(circle,rgba(190,198,177,.22),rgba(190,198,177,0) 68%);filter:blur(8px);pointer-events:none}
-.hero-copy>*{animation:heroRise .9s var(--ease-out) both}
-.hero-copy .eyebrow{animation-delay:.08s}.hero-copy h1{animation-delay:.16s}.hero-copy .hero-lede{animation-delay:.25s}.hero-copy .hero-actions{animation-delay:.34s}
-.hero-visual{animation:heroVisual .95s var(--ease-out) .18s both}
-@keyframes heroRise{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
-@keyframes heroVisual{from{opacity:0;transform:translateY(18px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
-.portrait-frame{box-shadow:0 30px 90px rgba(38,43,32,.11);transition:border-radius .7s var(--ease-out),box-shadow .7s var(--ease-out)}
-.portrait-frame img{transform:scale(1.015);transition:transform 1.2s var(--ease-out),filter .8s}
-.portrait-frame:hover{border-radius:190px 190px 32px 32px;box-shadow:0 38px 100px rgba(38,43,32,.16)}
-.portrait-frame:hover img{transform:scale(1.055);filter:saturate(.95)}
-.float-note{animation:floatNote 6s ease-in-out infinite}
-@keyframes floatNote{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .35s var(--ease-out),background .3s,color .3s,border-color .3s,box-shadow .3s}
-.btn:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.18) 48%,transparent 76%);transform:translateX(-130%);transition:transform .7s var(--ease-out)}
-.btn:hover:after{transform:translateX(130%)}.btn-dark:hover{box-shadow:0 12px 30px rgba(25,28,22,.16)}
-.project-card{transform:translateY(0);transition:transform .65s var(--ease-out),box-shadow .65s var(--ease-out),border-color .4s}
-.project-card:hover{transform:translateY(-8px);border-color:#d6d9cf;box-shadow:0 28px 70px rgba(20,22,18,.10)}
-.project-media:after{content:"Explore case study ↗";position:absolute;right:16px;bottom:16px;padding:10px 13px;border-radius:99px;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);font:600 10px Manrope;letter-spacing:.01em;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s var(--ease-out)}
-.project-card:hover .project-media:after,.project-card:focus-visible .project-media:after{opacity:1;transform:translateY(0)}
-.project-media img{will-change:transform}
-.filter{transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease-out)}.filter:active{transform:scale(.96)}
-.section-title,.about-copy h2,.contact-panel h2{ text-wrap:balance }
-.capability,.timeline-item,.education-card{transition:background .35s,border-color .35s,transform .45s var(--ease-out)}
-.capability:hover{padding-left:12px;background:linear-gradient(90deg,rgba(226,230,218,.48),transparent);}
-.timeline-item:hover{padding-left:10px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent)}
-.education-card:hover{transform:translateY(-4px);border-color:#cbd0c2;background:rgba(255,255,255,.8)}
-.case-hero h1{animation:heroRise .7s var(--ease-out) both}
-.case-cover{box-shadow:0 24px 70px rgba(20,22,18,.07);transition:transform .8s var(--ease-out),box-shadow .8s}
-.case-cover:hover{transform:translateY(-3px);box-shadow:0 34px 85px rgba(20,22,18,.11)}
-.case-section{transition:background .35s}
-.case-section h2{ text-wrap:balance }
-.case-gallery img{cursor:zoom-in;transition:transform .6s var(--ease-out),box-shadow .6s;}
-.case-gallery img:hover{transform:translateY(-4px);box-shadow:0 22px 55px rgba(20,22,18,.12)}
-.case-nav a{transition:color .25s,transform .35s var(--ease-out)}.case-nav a:hover{color:var(--accent-dark);transform:translateY(-3px)}
-.reveal{opacity:0;transform:translateY(28px);filter:blur(2px);transition:opacity .85s var(--ease-out),transform .85s var(--ease-out),filter .85s var(--ease-out)}.reveal.in{opacity:1;transform:none;filter:blur(0)}
-.lightbox{position:fixed;inset:0;z-index:150;background:rgba(15,17,14,.92);display:grid;place-items:center;padding:5vw;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;backdrop-filter:blur(14px)}
-.lightbox.open{opacity:1;visibility:visible}.lightbox img{max-width:min(1200px,92vw);max-height:84vh;object-fit:contain;border-radius:10px;box-shadow:0 30px 100px #0006;transform:scale(.97);transition:transform .45s var(--ease-out)}.lightbox.open img{transform:scale(1)}
-.lightbox-close{position:absolute;top:24px;right:28px;width:46px;height:46px;border:1px solid #ffffff55;border-radius:50%;background:#ffffff12;color:white;font-size:25px;cursor:pointer;transition:background .2s,transform .3s}.lightbox-close:hover{background:#ffffff28;transform:rotate(90deg)}.lightbox-caption{position:absolute;bottom:22px;left:20px;right:20px;text-align:center;color:#ffffffa8;font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase}
-:focus-visible{outline:2px solid #71815f;outline-offset:4px}
-@media(hover:hover) and (pointer:fine){.project-card,.btn,.filter{will-change:transform}}
-@media(max-width:640px){.skills-grid{grid-template-columns:1fr}.hero:before{width:300px;height:300px;right:0}.project-media:after{opacity:1;transform:none}.float-note{animation:none}.capability:hover,.timeline-item:hover{padding-left:0}.lightbox{padding:18px}.lightbox img{max-width:94vw;max-height:78vh}}
-@media(prefers-reduced-motion:reduce){.hero-copy>*,.hero-visual,.float-note{animation:none!important}.project-card,.btn,.filter,.portrait-frame,.portrait-frame img,.reveal{transition:none!important}.reveal{opacity:1;transform:none;filter:none}}
+/* Header */
+.header{height:var(--nav);position:sticky;top:0;z-index:60;background:rgba(245,248,253,.84);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border-bottom:1px solid rgba(194,211,238,.65);transition:box-shadow .3s,background .3s}
+.header.scrolled{background:rgba(249,251,255,.95);box-shadow:0 8px 30px rgba(22,47,91,.06)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-width:170px}
+.brand-image{width:42px;height:42px;object-fit:contain}
+.brand-fallback{display:flex;align-items:center;gap:9px}
+.brand-mark{width:34px;height:34px;border:1px solid #d6e2f1;border-radius:11px;display:grid;place-items:center;position:relative}
+.brand-mark svg{width:22px;stroke:#2563eb;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.brand-mark b{position:absolute;right:4px;bottom:1px;color:#60a5fa}
+.brand-word{font:800 15px Manrope;letter-spacing:-.07em}
+.brand-word span{color:var(--blue)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{font-size:13px;font-weight:500;color:#52647f;transition:color .2s,transform .2s}
+.nav-links a:hover{color:var(--ink);transform:translateY(-1px)}
+.nav-links .nav-cta{padding:10px 18px;border:1px solid #cbd8eb;border-radius:99px;color:var(--ink);background:rgba(255,255,255,.7);font-weight:600}
+.nav-links .nav-cta:hover{border-color:var(--blue);color:var(--blue)}
+.menu-btn{display:none;border:1px solid var(--line);background:var(--glass);border-radius:12px;padding:10px;color:var(--ink)}
 
+/* Hero */
+.hero{min-height:650px;padding:74px 0 54px;display:grid;grid-template-columns:1.14fr .86fr;gap:6%;align-items:center;position:relative}
+.hero:before{content:'';position:absolute;width:570px;height:570px;border-radius:50%;right:-110px;top:45px;background:radial-gradient(circle,rgba(37,99,235,.13),rgba(37,99,235,0) 68%);pointer-events:none}
+.hero-copy{position:relative;z-index:2;max-width:690px}
+.eyebrow{color:#426aa9;display:flex;align-items:center;gap:10px;font-weight:500}
+.eyebrow:before{content:'';width:22px;height:1.5px;background:var(--blue)}
+.hero h1{font:700 clamp(48px,6.4vw,86px)/.98 Manrope;letter-spacing:-.075em;margin:22px 0 20px}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero-lede{max-width:560px;font-size:17px;line-height:1.68;color:var(--muted);margin:0 0 28px}
+.hero-lede strong{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:99px;padding:14px 22px;font-size:13px;font-weight:700;border:1px solid transparent;transition:transform .35s var(--ease),box-shadow .35s,background .3s,border-color .3s;position:relative;overflow:hidden;isolation:isolate}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:linear-gradient(135deg,#153a78,#2563eb);color:#fff;box-shadow:0 10px 26px rgba(37,99,235,.22)}
+.btn-dark:hover{background:linear-gradient(135deg,#12336c,#1d4ed8);box-shadow:0 16px 34px rgba(37,99,235,.28)}
+.btn-light{background:rgba(255,255,255,.78);border-color:#d4e1f3;color:var(--ink);backdrop-filter:blur(12px)}
+.btn-light:hover{background:#fff;border-color:#b8d1f6}
+.open-line{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:8px 15px;border-radius:99px;background:rgba(255,255,255,.75);border:1px solid #dce7f6;font-size:12px;font-weight:600;color:#1e293b}
+.status-dot{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 4px rgba(16,185,129,.18);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(16,185,129,0)}100%{box-shadow:0 0 0 4px rgba(16,185,129,0)}}
 
-.case-reading-intro{display:flex;justify-content:space-between;gap:20px;padding:0 0 20px;border-bottom:1px solid var(--line);font-size:10px;color:#82877c}.case-reading-intro .mono{color:#5d6850}@media(max-width:640px){.skills-grid{grid-template-columns:1fr}.case-reading-intro{flex-direction:column;gap:8px}}
-a:focus-visible,button:focus-visible,.project-card:focus-visible{outline:3px solid #879574;outline-offset:4px;border-radius:8px}
-/* ── Signature visual system: refined, tactile, and quietly expressive ── */
-:root{--ease-out:cubic-bezier(.16,1,.3,1);--accent-glow:#c8d0bb}
-.site-header{transition:background .35s,box-shadow .35s,border-color .35s}
-.site-header.scrolled{background:rgba(248,248,245,.9);box-shadow:0 8px 32px rgba(25,28,22,.055);border-color:#ffffff}
-.brand{font-size:19px;transition:transform .3s var(--ease-out)}.brand:hover{transform:translateY(-2px)}
-.nav-links a:not(.nav-cta){position:relative}.nav-links a:not(.nav-cta):after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--accent-dark);transition:right .35s var(--ease-out)}.nav-links a:not(.nav-cta):hover:after{right:0}
-.hero{position:relative;isolation:isolate;min-height:700px;padding-top:90px;padding-bottom:78px}.hero:before{content:"";position:absolute;z-index:-2;width:660px;height:660px;right:-170px;top:8px;border-radius:50%;background:radial-gradient(circle at 48% 45%,rgba(201,210,187,.62),rgba(218,222,210,.25) 38%,rgba(245,245,242,0) 70%);filter:blur(5px);animation:ambientDrift 12s ease-in-out infinite alternate}.hero:after{content:"";position:absolute;z-index:-1;inset:35px -30px 20px -30px;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(73,82,63,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(73,82,63,.11) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(90deg,transparent 0%,#000 75%,transparent 100%)}
-@keyframes ambientDrift{from{transform:translate3d(0,-10px,0) scale(.96)}to{transform:translate3d(-28px,18px,0) scale(1.04)}}
-.hero-copy{position:relative;z-index:2}.hero h1{font-size:clamp(64px,8vw,112px);line-height:.94;max-width:760px;text-wrap:balance}.hero h1 em{background:linear-gradient(110deg,#657154 5%,#a0a98f 48%,#647052 90%);background-clip:text;-webkit-background-clip:text;color:transparent}.hero-lede{max-width:540px;font-size:17px;line-height:1.8;color:#555a51}.hero-actions{gap:12px}.btn{min-height:48px;padding:14px 21px;transition:transform .45s var(--ease-out),box-shadow .45s,background .3s,border-color .3s}.btn-dark{box-shadow:0 8px 22px rgba(24,27,21,.13)}.btn-dark:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(24,27,21,.2)}.btn-light:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(24,27,21,.07)}
-.hero-visual{perspective:1100px;min-height:520px}.hero-visual:after{content:"";position:absolute;inset:5%;border-radius:50%;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),transparent 72%);pointer-events:none;opacity:.8;transition:opacity .5s}.portrait-frame{width:min(91%,440px);border-radius:230px 230px 26px 26px;box-shadow:0 35px 90px rgba(42,48,34,.14);transform:rotate(1.5deg);transition:transform .9s var(--ease-out),box-shadow .9s;outline:1px solid rgba(255,255,255,.8);outline-offset:7px}.portrait-frame:hover{transform:rotate(0deg) translateY(-6px);box-shadow:0 45px 100px rgba(42,48,34,.2)}.portrait-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,17,12,.38));pointer-events:none}.portrait-frame img{transition:transform 1.2s var(--ease-out),filter .7s}.portrait-frame:hover img{transform:scale(1.035);filter:saturate(.95)}.hero-orbit{position:absolute;border:1px solid rgba(105,119,86,.2);border-radius:50%;pointer-events:none}.orbit-one{width:490px;height:490px;transform:rotate(-20deg) scaleY(.78);animation:orbitTurn 38s linear infinite}.orbit-two{width:560px;height:560px;transform:rotate(35deg) scaleY(.78);border-style:dashed;opacity:.45;animation:orbitTurn 55s linear infinite reverse}@keyframes orbitTurn{to{rotate:360deg}}.float-note{right:-12px;bottom:45px;z-index:3;box-shadow:0 18px 55px rgba(24,29,20,.13);animation:noteFloat 6s ease-in-out infinite}.float-note-index{display:block;font:9px 'DM Mono';letter-spacing:.12em;color:#82877a;margin-bottom:8px}.float-note strong{font-size:15px}.hero-side-label{position:absolute;right:-32px;top:50%;writing-mode:vertical-rl;font:9px 'DM Mono';letter-spacing:.22em;color:#8a8e83;transform:translateY(-50%)}@keyframes noteFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.hero-foot{border-color:#d5d8ce;padding:25px 0}.availability{font-weight:600;color:#555b4e}.dot{animation:statusPulse 2.2s ease-out infinite}@keyframes statusPulse{0%{box-shadow:0 0 0 0 rgba(129,147,110,.32)}70%{box-shadow:0 0 0 8px rgba(129,147,110,0)}100%{box-shadow:0 0 0 0 rgba(129,147,110,0)}}
-.proof-strip{background:#20231e;color:#f5f5f2;padding:33px 0 36px;position:relative;overflow:hidden}.proof-strip:after{content:"";position:absolute;width:460px;height:460px;border:1px solid #ffffff12;border-radius:50%;right:-140px;top:-350px;box-shadow:0 0 0 45px #ffffff06,0 0 0 90px #ffffff04}.proof-grid{display:grid;grid-template-columns:1.55fr repeat(3,1fr);align-items:center;gap:30px;position:relative;z-index:1}.proof-intro .eyebrow{color:#aeb5a3}.proof-intro p{font:500 15px/1.5 Manrope;color:#d6d9d1;max-width:260px;margin:13px 0 0;letter-spacing:-.02em}.proof-stat{border-left:1px solid #ffffff22;padding-left:28px;display:flex;flex-direction:column;gap:7px}.proof-stat strong{font:600 clamp(35px,4vw,51px)/1 Manrope;letter-spacing:-.08em;color:#fff}.proof-stat strong span{color:#aeb99a}.proof-stat>span{font:10px/1.55 'DM Mono';letter-spacing:.045em;color:#aeb3a8;text-transform:uppercase}
-.ticker{overflow:hidden;background:#e8eae3;border-bottom:1px solid #dfe1d9;padding:14px 0}.ticker-track{width:max-content;display:flex;align-items:center;gap:28px;animation:tickerMove 34s linear infinite}.ticker-track span{font:10px 'DM Mono';letter-spacing:.14em;text-transform:uppercase;color:#646b5d}.ticker-track i{font-style:normal;color:#9aa38c;font-size:14px}@keyframes tickerMove{to{transform:translateX(-50%)}}.ticker:hover .ticker-track{animation-play-state:paused}
-.work-section{background:linear-gradient(180deg,#eff0eb 0%,#e9ebe4 100%);position:relative}.work-section:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 0%,rgba(255,255,255,.8),transparent 42%);pointer-events:none}.work-section .wrap{position:relative}.section-title{letter-spacing:-.08em}.project-grid{gap:24px}.project-card{border:1px solid rgba(220,223,214,.9);box-shadow:0 4px 18px rgba(24,29,20,.025);transition:transform .65s var(--ease-out),box-shadow .65s var(--ease-out),border-color .4s}.project-card:hover{transform:translateY(-9px);box-shadow:0 30px 75px rgba(28,34,23,.12);border-color:#cbd1c1}.project-media{aspect-ratio:1.62;background:linear-gradient(135deg,#e2e5dc,#f7f7f3)}.project-media:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,32,22,.0),rgba(26,32,22,.08));opacity:0;transition:opacity .6s}.project-card:hover .project-media:after{opacity:1}.project-media img{transition:transform 1.1s var(--ease-out),filter .8s}.project-card:hover .project-media img{transform:scale(1.055);filter:saturate(1.06)}.project-body{padding:27px 29px 28px}.project-title{font-size:29px}.project-desc{font-size:13px;line-height:1.8}.project-link-label{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #eceee8;padding:13px 0 16px;margin-top:auto;margin-bottom:15px;font:600 11px Manrope;color:#48513e}.project-link-label span{font-size:16px;transition:transform .35s var(--ease-out)}.project-card:hover .project-link-label span{transform:translate(3px,-3px)}.project-card .tags{margin-top:0}.project-number{backdrop-filter:blur(12px);box-shadow:0 4px 15px #0000000c}
-.process-section{background:#f8f8f5}.process-section .section-title em{font-style:normal;color:#8c967c}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.process-card{position:relative;padding:25px 25px 30px 0;min-height:235px;border-right:1px solid var(--line);transition:background .35s,padding .35s}.process-card:not(:first-child){padding-left:25px}.process-card:last-child{border-right:0}.process-card>span{font:10px 'DM Mono';color:#8d9384}.process-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:#ecefe7;color:#59654d;font-size:20px;margin:30px 0 20px;transition:transform .5s var(--ease-out),background .35s}.process-card:hover .process-icon{transform:translateY(-5px) rotate(-7deg);background:#dce3d2}.process-card h3{font:600 21px Manrope;letter-spacing:-.045em;margin:0 0 9px}.process-card p{font-size:12px;line-height:1.75;color:var(--muted);margin:0;max-width:240px}.process-card:hover{background:linear-gradient(180deg,rgba(235,239,229,.4),transparent)}
-.about-section{gap:10%}.about-copy h2,.contact-panel h2{letter-spacing:-.085em}.capability{transition:padding .4s var(--ease-out),background .4s}.capability:hover{padding-left:12px;background:linear-gradient(90deg,rgba(236,239,231,.7),transparent)}.capability h3{transition:color .25s}.capability:hover h3{color:#647151}.timeline-item{transition:padding .4s var(--ease-out),background .4s}.timeline-item:hover{padding-left:12px;background:linear-gradient(90deg,rgba(255,255,255,.35),transparent)}.education-card{transition:transform .5s var(--ease-out),box-shadow .5s,border-color .4s}.education-card:hover{transform:translateY(-5px);box-shadow:0 18px 45px rgba(24,29,20,.07);border-color:#cbd1c1}
-.contact-panel{background:radial-gradient(ellipse at 95% 0%,#424a39 0%,transparent 40%),linear-gradient(125deg,#20231e,#292e24);box-shadow:0 28px 80px rgba(26,31,22,.13)}.contact-panel:before{content:"NP";position:absolute;right:6%;bottom:-.38em;font:800 clamp(150px,26vw,340px)/1 Manrope;letter-spacing:-.12em;color:#ffffff08;pointer-events:none}.contact-panel h2{position:relative;z-index:1}.contact-panel p{position:relative;z-index:1}.contact-panel .btn{transition:transform .4s var(--ease-out),box-shadow .4s}.contact-panel .btn:hover{transform:translateY(-4px);box-shadow:0 14px 35px #0004}
-.case-hero{padding-top:90px}.case-hero h1{font-size:clamp(60px,8vw,104px)}.case-cover{box-shadow:0 28px 80px rgba(24,29,20,.09);transition:transform .8s var(--ease-out),box-shadow .8s}.case-cover:hover{transform:translateY(-4px);box-shadow:0 40px 100px rgba(24,29,20,.14)}.case-content{max-width:930px}.case-section{padding:46px 0;scroll-margin-top:100px}.case-section .mono{font-size:9px;letter-spacing:.16em}.case-section h2{font-size:clamp(28px,3vw,39px)}.case-section p{font-size:14px;line-height:1.95}.case-gallery{gap:18px;margin:55px 0}.case-gallery img{border-radius:18px;box-shadow:0 12px 38px rgba(24,29,20,.06);cursor:zoom-in;transition:transform .65s var(--ease-out),box-shadow .65s}.case-gallery img:hover{transform:translateY(-5px);box-shadow:0 24px 55px rgba(24,29,20,.12)}.outcome-item{transition:transform .4s var(--ease-out),box-shadow .4s}.outcome-item:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(24,29,20,.08)}
-.scroll-progress{height:2px}.scroll-progress span{background:linear-gradient(90deg,#667452,#b1b99e)}.reveal{transform:translateY(28px);filter:blur(3px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out),filter .9s var(--ease-out)}.reveal.in{filter:blur(0)}
-@media(max-width:850px){.hero{min-height:580px}.hero h1{font-size:clamp(58px,8vw,84px)}.proof-grid{grid-template-columns:1.3fr repeat(3,1fr);gap:18px}.proof-stat{padding-left:17px}.process-card{padding-right:16px}.process-card:not(:first-child){padding-left:16px}}
-@media(max-width:640px){.skills-grid{grid-template-columns:1fr}.hero{padding-top:68px}.hero h1{font-size:clamp(56px,15vw,78px)}.hero:before{width:340px;height:340px;right:-120px;top:330px}.hero:after{inset:20px -12px;opacity:.1;background-size:48px 48px}.hero-visual{min-height:390px}.portrait-frame{width:76%;max-width:330px}.hero-orbit.orbit-one{width:360px;height:360px}.hero-orbit.orbit-two{width:410px;height:410px}.hero-side-label{display:none}.float-note{right:-2px;bottom:25px;padding:14px}.proof-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.proof-intro{grid-column:1/-1}.proof-intro p{max-width:340px}.proof-stat{padding-left:15px}.proof-stat:nth-child(2){border-left:0;padding-left:0}.ticker-track{gap:18px}.process-grid{grid-template-columns:1fr 1fr}.process-card{min-height:210px;border-bottom:1px solid var(--line);padding:20px 14px 22px 0}.process-card:not(:first-child){padding-left:14px}.process-card:nth-child(2){border-right:0}.process-card:nth-child(3){padding-left:0}.process-card:nth-child(3),.process-card:nth-child(4){border-bottom:0}.process-icon{margin:22px 0 16px}.project-body{padding:22px}.project-title{font-size:26px}.case-hero{padding-top:55px}}
-@media(prefers-reduced-motion:reduce){.hero:before,.hero-orbit,.float-note,.ticker-track,.dot{animation:none!important}.portrait-frame,.project-card,.project-media img,.case-gallery img,.education-card,.process-icon{transition:none!important}}
+.hero-visual{min-height:490px;display:grid;place-items:center;position:relative;z-index:1}
+.orbit{position:absolute;border:1px solid rgba(37,99,235,.2);border-radius:50%;pointer-events:none}
+.orbit.a{width:460px;height:460px;transform:scaleY(.78) rotate(-24deg);animation:orbit 52s linear infinite}
+.orbit.b{width:540px;height:540px;transform:scaleY(.78) rotate(22deg);border-style:dashed;opacity:.55;animation:orbit 68s linear infinite reverse}
+@keyframes orbit{to{rotate:336deg}}
+.portrait{width:min(82%,380px);aspect-ratio:4/5;border-radius:210px 210px 28px 28px;overflow:hidden;position:relative;background:#e4edf9;box-shadow:0 35px 90px rgba(30,62,120,.18);transform:rotate(2deg);transition:transform .8s var(--ease),box-shadow .8s}
+.portrait:hover{transform:rotate(0) translateY(-6px);box-shadow:0 45px 110px rgba(30,62,120,.22)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 32%;transition:transform 1.2s var(--ease)}
+.portrait:hover img{transform:scale(1.03)}
+.portrait:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(180deg,transparent,rgba(12,17,28,.56));pointer-events:none}
+.portrait-label{position:absolute;bottom:22px;left:24px;color:#fff;z-index:1;font-size:12px;font-weight:500;letter-spacing:.02em}
+.glass-card{position:absolute;background:rgba(255,255,255,.84);border:1px solid rgba(255,255,255,.95);backdrop-filter:blur(20px) saturate(145%);-webkit-backdrop-filter:blur(20px) saturate(145%);box-shadow:0 18px 55px rgba(27,54,105,.12);border-radius:18px}
+.float-stat{right:-4px;bottom:52px;padding:16px 20px;min-width:185px;animation:float 6s ease-in-out infinite}
+.float-stat .mono{font-size:9px;color:#426aa9}
+.float-stat strong{display:block;font:800 24px Manrope;letter-spacing:-.06em;margin:4px 0 2px;color:var(--ink)}
+.float-stat span:last-child{font-size:11px;color:var(--muted)}
+.float-chip{left:-12px;top:88px;padding:13px 16px;font-size:12px;color:#3e5c8b;animation:float 7s ease-in-out infinite reverse}
+.float-chip b{font:700 13px Manrope;color:#153a78}
+@keyframes float{50%{transform:translateY(-8px)}}
 
+/* Impact Proof Bar */
+.proof{background:var(--dark);color:#f8fbff;padding:34px 0;position:relative;overflow:hidden}
+.proof:after{content:'';position:absolute;width:430px;height:430px;border:1px solid #ffffff12;border-radius:50%;right:-100px;top:-330px;box-shadow:0 0 0 45px #ffffff07,0 0 0 90px #ffffff04}
+.proof-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:28px;align-items:center;position:relative;z-index:1}
+.proof-intro .mono{color:#93c5fd}
+.proof-intro p{font:600 16px/1.45 Manrope;color:#e0eaff;max-width:280px;margin:8px 0 0}
+.stat{padding-left:26px;border-left:1px solid #ffffff24}
+.stat strong{font:700 clamp(36px,4vw,48px)/1 Manrope;letter-spacing:-.07em}
+.stat strong i{font-style:normal;color:#60a5fa}
+.stat span{display:block;font:10px/1.5 'DM Mono';letter-spacing:.08em;text-transform:uppercase;color:#cbd5e1;margin-top:8px}
 
-/* Recruiter-first refinement + Nielsen heuristic section */
-:root{--focus:#526344}
-html{scroll-padding-top:calc(var(--nav) + 22px)}
-:focus-visible{outline:3px solid #788b62;outline-offset:4px;border-radius:5px}
-.hero-roleline{display:flex;align-items:center;gap:10px 13px;flex-wrap:wrap;margin-top:27px;color:#666b60;font-size:11px}
-.hero-roleline .mono{font-size:9px;color:#7d8376}.hero-roleline i{width:3px;height:3px;border-radius:50%;background:#a4aa9b}
-.principles-section{background:#20231e;color:#f5f5f2;position:relative;overflow:hidden}
-.principles-section:before{content:"";position:absolute;width:650px;height:650px;border:1px solid #ffffff0d;border-radius:50%;right:-300px;top:-300px;box-shadow:0 0 0 55px #ffffff06,0 0 0 110px #ffffff04;pointer-events:none}
-.principles-section .wrap{position:relative}.principles-section .eyebrow{color:#aeb5a3}.principles-section .section-title em{font-style:normal;color:#a9b598}.principles-section .section-intro{color:#b7bcb2}
-.principles-intro{display:flex;align-items:center;gap:20px;padding:22px 0 30px;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20;margin-bottom:22px}
-.principles-count{font:600 56px/1 Manrope;letter-spacing:-.08em;color:#aab69a}.principles-intro p{font-size:12px;line-height:1.7;color:#c2c7bd;margin:0}.principles-intro strong{font:600 15px Manrope;color:#fff}
-.principles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}
-.principle-card{padding:25px 0 27px;border-bottom:1px solid #ffffff1b;transition:padding .3s,background .3s}.principle-card:hover{padding-left:10px;background:linear-gradient(90deg,#ffffff08,transparent)}
-.principle-card>span{font:9px 'DM Mono';letter-spacing:.13em;color:#a9b598}.principle-card h3{font:600 19px Manrope;letter-spacing:-.04em;margin:12px 0 8px;color:#f7f7f3}.principle-card p{font-size:12px;line-height:1.8;color:#b8beb2;margin:0;max-width:490px}
-.principles-note{font-size:10px;line-height:1.7;color:#9ea698;margin:22px 0 0;max-width:760px}
-/* Make clickable cards and controls easier to discover and operate. */
-.project-card:focus-visible,.filter:focus-visible,.btn:focus-visible,.nav-links a:focus-visible{outline:3px solid #788b62;outline-offset:4px}
-.filter{min-height:40px}.btn{min-height:46px}.nav-links a{padding-block:10px}
-@media(max-width:640px){.hero-roleline{gap:9px 10px;margin-top:22px}.hero-roleline span:not(.mono){font-size:10px}.principles-grid{grid-template-columns:1fr}.principles-intro{align-items:flex-start}.principles-count{font-size:48px}.principle-card{padding:22px 0}.principles-section{padding:82px 0}.principle-card h3{font-size:18px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.principle-card,.project-card,.btn{transition:none!important}}
+/* Sections & Filter Controls */
+.section{padding:96px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:36px;flex-wrap:wrap}
+.section-title{font:700 clamp(38px,4.8vw,60px)/1.02 Manrope;letter-spacing:-.075em;margin:12px 0 0}
+.section-title em{font-style:normal;color:var(--blue)}
+.section-intro{max-width:440px;font-size:14px;line-height:1.7;color:var(--muted);margin:0}
 
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filter-btn{padding:9px 16px;border-radius:99px;border:1px solid #d4e1f3;background:rgba(255,255,255,.78);color:var(--muted);font:600 12px Manrope;transition:all .25s var(--ease)}
+.filter-btn:hover{border-color:var(--blue);color:var(--ink);background:#fff}
+.filter-btn.active{background:var(--dark);border-color:var(--dark);color:#fff;box-shadow:0 8px 20px rgba(16,26,46,.15)}
 
-/* NParkerDesigner identity system */
-.brand-lockup{display:inline-flex;align-items:center;gap:11px;letter-spacing:0;min-width:max-content}
-.brand-image{display:block;width:auto;height:42px;max-width:190px;object-fit:contain;object-position:left center}.brand-fallback{align-items:center;gap:11px}
-.brand-mark{width:39px;height:39px;border-radius:12px;background:#20231e;display:grid;place-items:center;position:relative;box-shadow:0 5px 16px rgba(22,26,20,.13);transition:transform .25s,box-shadow .25s}
-.brand-mark svg{width:25px;height:25px;fill:none;stroke:#f5f5f2;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.brand-mark b{position:absolute;right:6px;bottom:3px;color:#aeb99a;font:800 16px Manrope;line-height:1}
-.brand-lockup:hover .brand-mark{transform:translateY(-2px) rotate(-3deg);box-shadow:0 9px 24px rgba(22,26,20,.2)}
-.brand-word{font:700 15px Manrope,sans-serif;letter-spacing:-.055em;color:var(--ink)}
-.brand-word span{font-weight:500;color:#777c70}
-.linkedin-proof{margin-top:32px;padding:23px 24px 22px;border:1px solid var(--line);border-left:3px solid var(--accent-dark);border-radius:0 16px 16px 0;background:rgba(255,255,255,.52)}
-.linkedin-proof blockquote{margin:0;color:#41453d;font:500 15px/1.7 Manrope;letter-spacing:-.02em}
-.linkedin-proof cite{display:block;margin-top:13px;color:var(--muted);font:10px 'DM Mono';font-style:normal;letter-spacing:.08em;text-transform:uppercase}
-.concept-note{margin:24px 0 0;padding:16px 19px;border:1px solid #d9dbd3;border-radius:14px;color:#686c63;font-size:11px;line-height:1.7;background:#f7f8f4}
-.concept-note strong{color:#34382f}
-@media(max-width:640px){.brand-mark{width:35px;height:35px}.brand-word{font-size:13px}.linkedin-proof{padding:19px}.linkedin-proof blockquote{font-size:14px}}
+/* Selected Work */
+.work-section{background:linear-gradient(180deg,#eaf1fb 0%,#f5f8fd 100%);position:relative;overflow:hidden}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.project-card{background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;box-shadow:0 8px 28px rgba(30,62,120,.04);transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .3s}
+.project-card.hidden-card{display:none}
+.project-card.flagship{grid-column:1/-1;display:grid;grid-template-columns:1.08fr .92fr;border:1px solid #bfd7f8;box-shadow:0 16px 48px rgba(37,99,235,.09)}
+.project-card.flagship .project-media{aspect-ratio:auto;min-height:360px}
+.project-card.flagship .project-body{padding:36px 38px}
+.project-card.flagship .project-title{font-size:34px}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 28px 70px rgba(32,76,148,.13);border-color:#93c5fd}
+.project-media{aspect-ratio:1.65;overflow:hidden;position:relative;background:linear-gradient(135deg,#101a2e,#1e3a6e)}
+.project-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.project-card:hover .project-media img{transform:scale(1.04)}
+.project-no{position:absolute;top:16px;left:18px;z-index:1;background:rgba(255,255,255,.92);border:1px solid #fff;border-radius:99px;padding:6px 12px;font:10px 'DM Mono';color:#1d4ed8;font-weight:600}
+.project-badge{position:absolute;top:16px;right:18px;z-index:1;background:#10b981;color:#fff;border-radius:99px;padding:6px 12px;font:10px 'DM Mono';font-weight:600;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 6px 18px rgba(16,185,129,.3)}
+.project-body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.project-kicker{font:10px 'DM Mono';letter-spacing:.12em;text-transform:uppercase;color:#426aa9;margin-bottom:8px;font-weight:500}
+.project-title-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.project-title{font:700 28px Manrope;letter-spacing:-.06em;margin:0}
+.project-arrow{width:38px;height:38px;display:grid;place-items:center;border:1px solid #dce7f6;border-radius:50%;font-size:17px;transition:all .3s var(--ease);flex-shrink:0}
+.project-card:hover .project-arrow{background:var(--blue);color:#fff;border-color:var(--blue);transform:rotate(45deg)}
+.project-desc{font-size:14px;line-height:1.65;color:var(--muted);margin:10px 0 16px}
+.project-metric-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:#eff6ff;border:1px solid #dbeafe;color:#1e40af;font-size:12px;font-weight:600;margin-bottom:16px;width:fit-content}
+.project-highlights{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.project-highlights span{font-size:11px;font-weight:500;padding:5px 10px;border-radius:8px;background:#f0f5fc;color:#2c4369}
+.project-footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eaf1fb;padding-top:14px;margin-top:auto;color:var(--blue);font:700 12px Manrope}
 
+/* Custom SVG Architecture Preview inside Flagship Card */
+.ohana-canvas{width:100%;height:100%;padding:28px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 85% 15%,#2563eb 0%,#101a2e 62%);color:#fff}
+.ohana-top{display:flex;justify-content:space-between;align-items:center;margin-top:34px}
+.ohana-tag{font:10px 'DM Mono';color:#93c5fd;letter-spacing:.1em}
+.ohana-grid-ui{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.ohana-tile{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:14px}
+.ohana-tile strong{display:block;font:700 20px Manrope;color:#fff;margin-bottom:2px}
+.ohana-tile span{font-size:11px;color:#cbd5e1}
+.ohana-flow{display:flex;align-items:center;gap:8px;font:10px 'DM Mono';color:#bfdbfe;background:rgba(15,23,42,.55);padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.1)}
+
+/* Merged Tabbed Section: Capabilities & Credentials */
+.tabs-nav{display:inline-flex;gap:6px;padding:6px;background:#e6eef9;border-radius:14px;margin-bottom:30px;flex-wrap:wrap}
+.tab-btn{padding:10px 18px;border:0;border-radius:10px;background:transparent;color:var(--muted);font:600 13px Manrope;transition:all .25s var(--ease)}
+.tab-btn:hover{color:var(--ink)}
+.tab-btn.active{background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(25,48,88,.08)}
+.tab-panel{display:none;animation:fadeIn .35s var(--ease)}
+.tab-panel.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cap-card{padding:28px;border:1px solid #dce7f6;border-radius:20px;background:rgba(255,255,255,.82);transition:transform .4s var(--ease),box-shadow .4s}
+.cap-card:hover{transform:translateY(-4px);background:#fff;box-shadow:0 18px 45px rgba(28,55,105,.07)}
+.cap-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#e8f0fb;color:#2456a6;font-size:18px;margin-bottom:20px}
+.cap-card h3{font:700 20px Manrope;letter-spacing:-.04em;margin:0 0 10px}
+.cap-list{margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.75}
+.cap-list li{margin-bottom:4px}
+
+.stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stack-group{padding:24px;border:1px solid #dce7f6;border-radius:20px;background:rgba(255,255,255,.82)}
+.stack-group h4{font:700 15px Manrope;margin:0 0 14px;color:var(--ink)}
+.tool-line{display:flex;flex-wrap:wrap;gap:8px}
+.tool{padding:8px 13px;border:1px solid #dce7f6;background:#fff;border-radius:99px;font-size:12px;font-weight:500;color:#2c4369}
+
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info-card{border:1px solid #dce5f0;border-radius:20px;background:rgba(255,255,255,.84);padding:28px}
+.info-card .mono{color:#426aa9;font-weight:500}
+.info-card h3{font:700 19px Manrope;letter-spacing:-.04em;margin:12px 0 8px}
+.info-card p{font-size:13.5px;line-height:1.65;color:var(--muted);margin:0}
+.info-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.info-tags span{font-size:11px;font-weight:600;background:#eaf1fb;border-radius:99px;padding:6px 12px;color:#2456a6}
+.quote-card{margin-top:20px;padding:24px 28px;border:1px solid #dce7f6;border-radius:20px;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.quote-card blockquote{font:600 16px/1.55 Manrope;letter-spacing:-.02em;margin:0;color:#1e293b;max-width:680px}
+.quote-card cite{font:10px 'DM Mono';font-style:normal;color:#426aa9;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+
+/* Experience */
+.experience{background:#eaf1fb}
+.timeline{border-top:1px solid #d4e1f3}
+.timeline-row{display:grid;grid-template-columns:165px 1fr 170px;gap:24px;padding:26px 12px;border-bottom:1px solid #d4e1f3;align-items:start;transition:background .3s;border-radius:12px}
+.timeline-row:hover{background:rgba(255,255,255,.72)}
+.timeline-date{font:10px 'DM Mono';letter-spacing:.1em;color:#426aa9;padding-top:4px;font-weight:500}
+.timeline-role{font:700 18px Manrope;letter-spacing:-.04em;margin:0 0 4px}
+.timeline-org{font-size:13px;font-weight:600;color:#334766;margin-bottom:8px}
+.timeline-bullets{margin:0;padding-left:18px;font-size:13.5px;line-height:1.65;color:var(--muted);max-width:680px}
+.timeline-bullets li{margin-bottom:3px}
+.timeline-type{text-align:right;font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:#426aa9;padding-top:4px}
+.timeline-note{margin:20px 0 0;color:var(--muted);font-size:13px}
+.timeline-note:before{content:"+";color:var(--blue);font-weight:700;margin-right:8px}
+
+/* Contact */
+.contact{padding:56px 0 70px}
+.contact-panel{position:relative;overflow:hidden;background:radial-gradient(ellipse at 95% 0%,#2456a6,transparent 45%),linear-gradient(125deg,#101a2e,#17345f);border-radius:28px;padding:64px;color:#f8fbff;box-shadow:0 28px 85px rgba(26,34,42,.16)}
+.contact-panel:before{content:'NP';position:absolute;right:5%;bottom:-.35em;font:800 clamp(160px,25vw,320px)/1 Manrope;letter-spacing:-.12em;color:#ffffff08;pointer-events:none}
+.contact-panel .eyebrow{color:#bfdbfe}
+.contact-panel h2{font:700 clamp(40px,5.5vw,70px)/1 Manrope;letter-spacing:-.08em;max-width:720px;margin:20px 0}
+.contact-panel p{font-size:15px;line-height:1.7;color:#dbeafe;max-width:520px;margin-bottom:28px}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:2}
+.contact-panel .btn-primary{background:#fff;color:var(--dark);font-weight:700}
+.contact-panel .btn-primary:hover{background:#eff6ff}
+.contact-panel .btn-light{background:rgba(255,255,255,.12);border-color:rgba(191,219,254,.38);color:#fff}
+.contact-panel .btn-light:hover{background:rgba(255,255,255,.22)}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0 0;color:var(--muted);font-size:12px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a:hover{color:var(--blue)}
+
+/* Case Study View, Process Artifacts & Interactive Slider */
+#caseView{display:none;min-height:80vh}
+#caseView.visible{display:block}
+#homeView.hidden{display:none}
+.case-top{padding:28px 0 0}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#426aa9;padding:8px 14px;border-radius:99px;background:#fff;border:1px solid #dce7f6}
+.back-link:hover{border-color:var(--blue);color:var(--blue)}
+.case-hero{padding:48px 0 40px;display:grid;grid-template-columns:1.1fr .7fr;gap:6%;align-items:end}
+.case-hero h1{font:700 clamp(44px,6.4vw,80px)/.98 Manrope;letter-spacing:-.08em;margin:16px 0}
+.case-subtitle{font-size:16px;line-height:1.7;color:var(--muted);max-width:580px;margin:0}
+.case-meta{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);padding-top:18px}
+.case-meta .mono{display:block;color:#426aa9;margin-bottom:6px}
+.case-meta strong{font:700 13px Manrope;color:var(--ink)}
+.case-cover{width:100%;aspect-ratio:1.95;object-fit:cover;border-radius:23px;box-shadow:0 25px 75px rgba(30,62,120,.12);cursor:zoom-in}
+.case-body{padding:56px 0 75px}
+.case-content{max-width:920px;margin:auto}
+.case-reading{display:flex;justify-content:space-between;gap:20px;padding-bottom:16px;border-bottom:1px solid var(--line);font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:#426aa9}
+.case-section{display:grid;grid-template-columns:185px 1fr;gap:42px;padding:32px 0;border-bottom:1px solid var(--line)}
+.case-section>.mono{color:#426aa9;padding-top:6px;font-weight:500}
+.case-section h2{font:700 clamp(24px,2.8vw,34px)/1.15 Manrope;letter-spacing:-.055em;margin:0 0 12px}
+.case-section p{font-size:14.5px;line-height:1.8;color:#334766;margin:0 0 12px}
+.case-section p:last-child{margin-bottom:0}
+.case-section ul{padding-left:18px;margin:10px 0;color:#334766}
+.case-section li{font-size:14px;line-height:1.75;padding:3px 0}
+
+/* Process Artifacts: Before/After, Trade-offs & Interactive Flow */
+.artifact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 6px}
+.artifact-box{padding:20px;border-radius:16px;border:1px solid #dce7f6;background:#fff}
+.artifact-box.before{background:#f8fafc;border-color:#e2e8f0}
+.artifact-box.after{background:#eff6ff;border-color:#bfdbfe}
+.artifact-label{display:inline-block;font:10px 'DM Mono';text-transform:uppercase;letter-spacing:.1em;padding:4px 9px;border-radius:6px;margin-bottom:10px;font-weight:600}
+.artifact-box.before .artifact-label{background:#e2e8f0;color:#475569}
+.artifact-box.after .artifact-label{background:#2563eb;color:#fff}
+.artifact-box h4{font:700 15px Manrope;margin:0 0 6px;color:var(--ink)}
+.artifact-box p{font-size:13px;line-height:1.6;margin:0;color:#334766}
+
+.flow-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 6px;padding:16px;background:#fff;border:1px solid #dce7f6;border-radius:16px}
+.flow-step{padding:8px 13px;border-radius:10px;background:#f0f5fc;border:1px solid #dce7f6;font:600 12px Manrope;color:#1e3a8a}
+.flow-arrow{color:#60a5fa;font-weight:700}
+
+/* Interactive Prototype Simulator inside Case Studies */
+.proto-box{margin:40px 0;background:#101a2e;color:#fff;border-radius:22px;padding:28px;box-shadow:0 20px 50px rgba(16,26,46,.18)}
+.proto-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.proto-head .mono{color:#93c5fd}
+.proto-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.proto-tab{padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#cbd5e1;font:600 12px Manrope;transition:all .2s}
+.proto-tab.active{background:#2563eb;border-color:#2563eb;color:#fff}
+.proto-stage{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.proto-stage h4{font:700 18px Manrope;margin:0 0 8px;color:#fff}
+.proto-stage p{font-size:13.5px;line-height:1.65;color:#cbd5e1;margin:0 0 12px}
+.proto-stat{display:inline-block;padding:6px 12px;border-radius:8px;background:rgba(16,185,129,.18);border:1px solid rgba(16,185,129,.35);color:#6ee7b7;font:600 12px Manrope}
+
+/* Gallery Slider */
+.slider-wrap{margin:40px 0;background:#fff;border:1px solid #dce7f6;border-radius:22px;padding:20px;box-shadow:0 14px 40px rgba(30,62,120,.06)}
+.slider-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.slider-controls{display:flex;gap:8px}
+.slider-btn{width:38px;height:38px;border-radius:50%;border:1px solid #d4e1f3;background:#f8fbff;color:var(--ink);display:grid;place-items:center;font-size:16px;transition:all .2s}
+.slider-btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.slider-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:6px}
+.slider-track::-webkit-scrollbar{display:none}
+.slider-slide{flex:0 0 78%;scroll-snap-align:start;border-radius:16px;overflow:hidden;border:1px solid #eaf1fb;background:#f5f8fd;cursor:zoom-in}
+.slider-slide img{width:100%;height:420px;object-fit:cover}
+.slider-dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.slider-dot{width:8px;height:8px;border-radius:99px;border:0;background:#cbd8eb;padding:0;transition:all .25s}
+.slider-dot.active{width:24px;background:var(--blue)}
+
+.case-callout{padding:22px 26px;background:#fff;border-left:4px solid var(--blue);border-radius:14px;font:600 16px/1.6 Manrope;margin-top:24px;color:var(--ink)}
+.case-outcome{background:#eaf1fb;padding:65px 0}
+.outcome-inner{max-width:920px;margin:auto}
+.outcome-inner h2{font:700 38px Manrope;letter-spacing:-.065em;margin:10px 0 22px}
+.outcome-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.outcome-item{background:#fff;border:1px solid #dce7f6;border-radius:16px;padding:22px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.outcome-item strong{display:block;color:var(--ink);font:700 15px Manrope;margin-bottom:6px}
+.case-nav{display:flex;justify-content:space-between;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
+.case-nav a{max-width:45%;font:700 18px Manrope;letter-spacing:-.04em}
+.case-nav small{display:block;font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:#426aa9;margin-bottom:6px}
+.case-nav a:hover{color:var(--blue)}
+
+/* Utilities */
+.lightbox{position:fixed;inset:0;background:rgba(8,17,35,.94);z-index:120;display:none;align-items:center;justify-content:center;padding:60px 24px 40px;backdrop-filter:blur(12px)}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(1100px,92vw);max-height:78vh;object-fit:contain;border-radius:12px}
+.lightbox-close{position:absolute;top:20px;right:25px;width:42px;height:42px;border:1px solid #ffffff55;border-radius:50%;background:#ffffff16;color:#fff;font-size:24px}
+.lightbox-caption{position:absolute;bottom:18px;left:20px;right:20px;text-align:center;color:#d4e0f0;font-size:12px}
+.back-top{position:fixed;right:24px;bottom:24px;z-index:55;width:46px;height:46px;border:1px solid rgba(191,211,241,.9);border-radius:50%;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);box-shadow:0 8px 28px rgba(20,48,91,.13);color:var(--blue);display:grid;place-items:center;font-size:18px;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s}
+.back-top.visible{opacity:1;visibility:visible;transform:none}
+.toast{position:fixed;left:50%;bottom:26px;z-index:150;transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#101a2e;color:#fff;padding:12px 20px;border-radius:99px;box-shadow:0 12px 40px rgba(12,27,53,.28);font-size:13px;font-weight:500;transition:opacity .25s,transform .25s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .hero{gap:4%;min-height:580px}
+  .proof-grid{grid-template-columns:1fr 1fr;gap:20px}
+  .project-card.flagship{grid-template-columns:1fr}
+  .cap-grid,.stack-grid{grid-template-columns:1fr}
+  .timeline-row{grid-template-columns:130px 1fr;gap:16px}
+  .timeline-type{grid-column:2;text-align:left;padding-top:0}
+  .case-section{grid-template-columns:145px 1fr;gap:24px}
+  .proto-stage{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  :root{--nav:66px}
+  .wrap{width:calc(100% - 32px)}
+  .nav-links{display:none;position:absolute;top:65px;left:0;right:0;padding:16px 20px 22px;background:rgba(248,251,255,.98);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .nav-links .nav-cta{border:0;background:none;padding:14px 0}
+  .menu-btn{display:block}
+  .hero{display:flex;flex-direction:column;padding:52px 0 40px;gap:32px;min-height:0}
+  .hero-visual{min-height:360px}
+  .portrait{width:74%;max-width:300px}
+  .orbit.a{width:330px;height:330px}
+  .orbit.b{width:390px;height:390px}
+  .float-chip{left:0;top:40px}
+  .float-stat{right:0;bottom:16px}
+  .section{padding:68px 0}
+  .project-grid,.edu-grid,.outcome-grid,.artifact-grid{grid-template-columns:1fr}
+  .timeline-row{grid-template-columns:1fr;gap:6px}
+  .timeline-type{grid-column:1}
+  .contact-panel{padding:38px 24px}
+  .case-hero{display:block;padding:36px 0 28px}
+  .case-meta{margin-top:20px}
+  .case-section{grid-template-columns:1fr;gap:8px}
+  .slider-slide{flex:0 0 92%}
+  .slider-slide img{height:280px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to content</a>
-<div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
-<header class="site-header"><div class="wrap nav"><a href="#home" class="brand brand-lockup" aria-label="NParkerDesigner — Nicholas Parker home"><img class="brand-image" src="https://drive.google.com/thumbnail?id=18TVuB1Bv8Uu4mJhcOYRUoKQaBmbjbORl&sz=w600" alt="NParkerDesigner logo" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex'"><span class="brand-fallback" style="display:none"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44" role="img"><path d="M9 34V10l26 24V10"/><path d="M9 34h26"/></svg><b>.</b></span><span class="brand-word">NParker<span>Designer</span></span></span></a><nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#work" data-nav="work">Work</a><a href="#about" data-nav="about">About</a><a href="#principles" data-nav="principles">UX principles</a><a href="#experience" data-nav="experience">Experience</a><a href="#contact" class="nav-cta" data-nav="contact">Let's talk ↗</a></nav><button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16M4 16h16"/></svg></button></div></header>
-<main id="main-content"><div id="homeView">
-<section class="wrap hero" id="home"><div class="hero-copy"><div class="eyebrow">Digital design · Technology · Product thinking · Waterloo, ON</div><h1>Turning complexity<br>into <em>clarity.</em></h1><p class="hero-lede">I’m a digital design and technology professional with a background in interaction design, information technology, software development and digital media. I combine UX and product design, software quality and usability, programming, data analysis and business operations to solve problems and improve digital experiences—with 300+ interface screens designed, 25+ Python dashboards built and three sentiment-analysis models developed for large-scale datasets.</p><div class="hero-actions"><a class="btn btn-dark" href="#work">Explore selected work <span class="arrow">↘</span></a><a class="btn btn-light" href="https://drive.google.com/file/d/12R5IjePVg9IrRHOwT7vDWRMd3ZS787vx/view?usp=sharing" target="_blank" rel="noopener">View résumé ↗</a></div><div class="hero-roleline"><span class="mono">OPEN TO</span><span>UX / Product</span><i></i><span>Software QA</span><i></i><span>Business & Systems Analysis</span><i></i><span>Digital Operations</span></div></div><div class="hero-visual"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="portrait-frame"><img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/6a4c68f3f9d89ff8158f8d33_NicholasProfile.png" alt="Nicholas Parker portrait" fetchpriority="high"><div class="portrait-caption">Nicholas Parker · Designer & problem solver</div></div><div class="float-note"><span class="float-note-index">A LITTLE ABOUT MY APPROACH</span><strong>Curious by nature.</strong>Thoughtful by design.<br>Practical in execution.</div><div class="hero-side-label">DESIGN × TECHNOLOGY × PEOPLE</div></div></section>
-<div class="wrap hero-foot"><span>UX & product design&nbsp;&nbsp;·&nbsp;&nbsp;Quality & usability&nbsp;&nbsp;·&nbsp;&nbsp;Digital systems</span><span class="availability"><i class="dot"></i> Open to thoughtful opportunities</span></div>
-<section class="proof-strip" aria-label="Selected experience highlights"><div class="wrap proof-grid"><div class="proof-intro"><span class="eyebrow">A few things I bring</span><p>Creative thinking, structured problem-solving and a strong foundation in technology.</p></div><div class="proof-stat"><strong data-count="300">300<span>+</span></strong><span>Figma screens<br>at OHANA</span></div><div class="proof-stat"><strong data-count="25">25<span>+</span></strong><span>Python reporting<br>dashboards</span></div><div class="proof-stat"><strong>200<span>+</span></strong><span>Quality assurance<br>audits</span></div></div></section>
-<div class="ticker" aria-label="Areas of focus"><div class="ticker-track"><span>Human-centred design</span><i>✳</i><span>Product thinking</span><i>✳</i><span>Quality & usability</span><i>✳</i><span>Digital systems</span><i>✳</i><span>Human-centred design</span><i>✳</i><span>Product thinking</span><i>✳</i><span>Quality & usability</span><i>✳</i><span>Digital systems</span><i>✳</i></div></div>
-<section class="section work-section" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / Selected work</div><h2 class="section-title">Ideas made tangible.</h2></div><p class="section-intro">Four end-to-end product concepts. Explore the thinking behind each one—from the problem and user needs to the experience, interface and lessons learned.</p></div><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="healthcare" aria-pressed="false">Healthcare</button><button class="filter" data-filter="accessibility" aria-pressed="false">Accessibility</button><button class="filter" data-filter="commerce" aria-pressed="false">Commerce & AR</button></div><div class="project-grid" id="projectGrid">
-<article class="project-card reveal" data-category="healthcare" data-project="diagnosa" tabindex="0" role="link" aria-label="Open Diagnosa case study"><div class="project-media"><img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/69699451414e44ce774a4736_Pixel%20True%20Mockup%20%2812%29.png" alt="Diagnosa mobile health assessment mockup" loading="lazy"><span class="project-number">01 / 04</span></div><div class="project-body"><div class="project-kicker">Healthcare · UX / Product design</div><div class="project-title-row"><h3 class="project-title">Diagnosa</h3><span class="project-arrow">↗</span></div><p class="project-desc">A guided self-assessment experience that replaces symptom-search overwhelm with calm, understandable next steps.</p><div class="project-link-label">Explore case study <span>↗</span></div><div class="tags"><span class="tag">Research</span><span class="tag">UX strategy</span><span class="tag">Mobile experience</span></div></div></article>
-<article class="project-card reveal" data-category="accessibility" data-project="forwheelz" tabindex="0" role="link" aria-label="Open ForWheelz case study"><div class="project-media"><img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/635f1f047080450ebf5697f3_Pixel%20True%20Mockup%20%2810%29.png" alt="ForWheelz wheelchair configuration product mockup" loading="lazy"><span class="project-number">02 / 04</span></div><div class="project-body"><div class="project-kicker">Accessibility · Product design</div><div class="project-title-row"><h3 class="project-title">ForWheelz</h3><span class="project-arrow">↗</span></div><p class="project-desc">A guided wheelchair configuration journey that makes complex choices visual, understandable and more empowering.</p><div class="project-link-label">Explore case study <span>↗</span></div><div class="tags"><span class="tag">Inclusive design</span><span class="tag">Configurator</span><span class="tag">Service flow</span></div></div></article>
-<article class="project-card reveal" data-category="healthcare" data-project="testchief" tabindex="0" role="link" aria-label="Open TestChief case study"><div class="project-media"><img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/635f10a2c7a1a7224f7da2bd_Pixel%20True%20Mockup%20%289%29.png" alt="TestChief diagnostic test booking mobile mockup" loading="lazy"><span class="project-number">03 / 04</span></div><div class="project-body"><div class="project-kicker">Healthcare · UX / Service design</div><div class="project-title-row"><h3 class="project-title">TestChief</h3><span class="project-arrow">↗</span></div><p class="project-desc">A diagnostic-test discovery and booking concept that turns fragmented requirements into a clear guided process.</p><div class="project-link-label">Explore case study <span>↗</span></div><div class="tags"><span class="tag">Information design</span><span class="tag">Booking flow</span><span class="tag">Accessibility</span></div></div></article>
-<article class="project-card reveal" data-category="commerce" data-project="carviewer" tabindex="0" role="link" aria-label="Open cARviewer case study"><div class="project-media"><img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/63560f99c396aea22553c289_Pixel%20True%20Mockup%20%286%29.png" alt="cARviewer augmented reality car visualization mockup" loading="lazy"><span class="project-number">04 / 04</span></div><div class="project-body"><div class="project-kicker">Automotive · AR / Product design</div><div class="project-title-row"><h3 class="project-title">cARviewer</h3><span class="project-arrow">↗</span></div><p class="project-desc">An augmented-reality vehicle visualization concept that helps buyers explore trims and accessories before committing.</p><div class="project-link-label">Explore case study <span>↗</span></div><div class="tags"><span class="tag">Augmented reality</span><span class="tag">Visualization</span><span class="tag">Decision support</span></div></div></article>
-</div><p class="concept-note"><strong>About the work:</strong> These are self-directed product and UX concepts created to demonstrate research, problem-solving and design process. They are not presented as shipped commercial products. Additional concept work includes StockBlock, Roundup and SkillSwap.</p></div></section>
-<section class="section" id="about"><div class="wrap about-section"><div class="about-copy"><div class="eyebrow">02 / A little about me</div><h2>Good work starts with understanding.</h2><p>I’m a digital design and technology professional based in Waterloo, Ontario. My background spans interaction design, information technology, software development, digital media and hands-on business operations. I enjoy understanding how technology works, solving practical problems and creating digital experiences that are clear, useful and reliable.</p><p>Before focusing more deeply on digital design, I built nine years of experience in food-service operations and leadership. That perspective shapes how I approach design: I think about real people, real constraints, busy workflows and what happens when a process has to work under pressure.</p><p>I enjoy untangling complicated problems: understanding what people need, finding where a process breaks down, and shaping a solution that feels intuitive. I care about the details, but I keep the bigger picture in view.</p><p>My approach is collaborative, curious and grounded in practical outcomes. I’m interested in the space where thoughtful design meets reliable technology.</p><div class="linkedin-proof"><blockquote>“His work ethic, knowledge, and willingness to go over and above were very impressive.”</blockquote><cite>Douglas Mochrie · Founder & CEO, OHANA</cite></div><div class="about-details"><div class="detail"><span class="mono">Based in</span><strong>Waterloo, Ontario</strong></div><div class="detail"><span class="mono">Focus</span><strong>People + systems</strong></div><div class="detail"><span class="mono">Approach</span><strong>Curious & considered</strong></div><div class="detail"><span class="mono">Currently</span><strong>Building what’s next</strong></div></div></div><div class="capabilities"><div class="capability"><span class="cap-number">01</span><h3>Product & experience design</h3><p>Turning user needs and complex journeys into clear flows, thoughtful interfaces and usable digital products.</p></div><div class="capability"><span class="cap-number">02</span><h3>Quality & usability</h3><p>Looking closely at how systems behave, where users get stuck and how to make experiences more consistent and dependable.</p></div><div class="capability"><span class="cap-number">03</span><h3>Analysis & digital systems</h3><p>Breaking down requirements, mapping processes and connecting the details between people, tools and outcomes.</p></div><div class="capability"><span class="cap-number">04</span><h3>Creative & technical execution</h3><p>Working across visual design, prototyping, web technologies, Python, data and documentation to move ideas forward.</p></div></div></div></section>
-<section class="section process-section" id="approach"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / How I approach a problem</div><h2 class="section-title">Thoughtful by process.<br><em>Practical by design.</em></h2></div><p class="section-intro">Good outcomes rarely come from jumping straight to screens. I like to understand the context, make the problem visible and work toward a solution that can be explained.</p></div><div class="process-grid"><article class="process-card"><span>01</span><div class="process-icon">⌕</div><h3>Understand</h3><p>Listen, research and clarify the problem before deciding what to build.</p></article><article class="process-card"><span>02</span><div class="process-icon">⌘</div><h3>Structure</h3><p>Map journeys, requirements and edge cases so the important details are visible.</p></article><article class="process-card"><span>03</span><div class="process-icon">✳</div><h3>Make</h3><p>Turn ideas into flows, prototypes and clear interfaces people can work with.</p></article><article class="process-card"><span>04</span><div class="process-icon">↗</div><h3>Validate</h3><p>Review the experience, test assumptions and refine what is confusing or fragile.</p></article></div></div></section>
-<section class="section principles-section" id="principles"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / Usability is intentional</div><h2 class="section-title">10 principles.<br><em>One clear experience.</em></h2></div><p class="section-intro">This portfolio is designed as a working example of the usability standards I value: clear feedback, familiar patterns, user control, accessibility and less friction.</p></div><div class="principles-intro"><span class="principles-count">10</span><p><strong>Nielsen’s 10 usability heuristics</strong><br>Applied to the structure and interactions of this site—not treated as a checklist pasted onto the page.</p></div><div class="principles-grid">
-<article class="principle-card"><span>01 / FEEDBACK</span><h3>Visibility of system status</h3><p>Scroll progress, active navigation, clear hover and focus states, and immediate filter feedback help visitors understand where they are and what just happened.</p></article>
-<article class="principle-card"><span>02 / FAMILIARITY</span><h3>Match with the real world</h3><p>Plain-language labels, recognizable project categories and a natural story—from introduction to work, experience and contact—use visitors’ existing mental models.</p></article>
-<article class="principle-card"><span>03 / CONTROL</span><h3>User control and freedom</h3><p>Visitors can move between sections, return from a case study, close image previews with Escape, and browse projects in either direction.</p></article>
-<article class="principle-card"><span>04 / CONSISTENCY</span><h3>Consistency and standards</h3><p>Shared typography, spacing, buttons, tags and navigation patterns make different sections feel like one coherent system.</p></article>
-<article class="principle-card"><span>05 / PREVENTION</span><h3>Error prevention</h3><p>Large tap targets, clear link labels, restrained interactions and visible focus states reduce accidental actions and make controls easier to identify.</p></article>
-<article class="principle-card"><span>06 / RECOGNITION</span><h3>Recognition over recall</h3><p>Project names, role labels, skill groupings and section headings stay visible, so visitors do not need to remember details from earlier pages.</p></article>
-<article class="principle-card"><span>07 / EFFICIENCY</span><h3>Flexibility and efficiency</h3><p>Quick section links, project filters, direct résumé access and one-click email or LinkedIn contact support both quick scans and deeper reviews.</p></article>
-<article class="principle-card"><span>08 / FOCUS</span><h3>Aesthetic and minimalist design</h3><p>Strong hierarchy, generous whitespace and limited visual decoration keep attention on evidence, projects and the information hiring teams need.</p></article>
-<article class="principle-card"><span>09 / RECOVERY</span><h3>Help users recover from errors</h3><p>Clear navigation labels, persistent access to the main work section and reversible image previews make it easy to regain orientation.</p></article>
-<article class="principle-card"><span>10 / SUPPORT</span><h3>Help and documentation</h3><p>Case studies explain the problem, design decisions and reflections; descriptive labels and meaningful image text add context beyond visuals.</p></article>
-</div><p class="principles-note">These are design intentions and implemented interface patterns—not a claim that the site has passed formal usability testing. The next validation step is testing with real recruiters and hiring managers.</p></div></section>
-<section class="section experience-section" id="experience"><div class="wrap"><div class="section-head"><div><div class="eyebrow">05 / Experience</div><h2 class="section-title">Learning by doing.</h2></div><p class="section-intro">A mix of design, technology, customer experience and operational work has shaped how I approach problems.</p></div><div class="timeline">
-<div class="timeline-item"><div class="timeline-date">OCT 2024 — PRESENT</div><div><h3 class="timeline-role">UX & Product Designer</h3><div class="timeline-org">NParkerDesigner · Freelance</div><p class="timeline-desc">Operate an independent UX and product design practice, developing digital concepts and design solutions from initial ideas through to prototypes. Translate user needs and project requirements into user flows, wireframes, interface concepts and interactive prototypes. Apply interaction design and usability principles to create intuitive, accessible experiences, and use Figma and other digital tools to communicate and refine ideas.</p></div><div class="timeline-type">Design & technology</div></div>
-<div class="timeline-item"><div class="timeline-date">2023 — PRESENT</div><div><h3 class="timeline-role">Food Service Assistant / Bakery Wrapper</h3><div class="timeline-org">Costco Wholesale</div><p class="timeline-desc">Support daily food court and bakery operations in a high-volume retail environment serving 1,000+ members. Assist with inventory control, product preparation, quality standards and operational reporting. Maintain food safety, sanitation and workplace standards while collaborating with the team to support service quality, accuracy and productivity.</p></div><div class="timeline-type">Operations</div></div>
-<div class="timeline-item"><div class="timeline-date">2022</div><div><h3 class="timeline-role">UX / UI Design Lead</h3><div class="timeline-org">OHANA</div><p class="timeline-desc">Designed 300+ Figma screens, user flows and interactive prototypes for a digital product concept. Conducted usability testing, competitor research and accessibility reviews to evaluate and improve the user experience. Presented design concepts, findings and recommendations directly to the CEO.</p></div><div class="timeline-type">Product design</div></div>
-<div class="timeline-item"><div class="timeline-date">2020</div><div><h3 class="timeline-role">Freelance Web Designer</h3><div class="timeline-org">NParkerDesigner · Local retail client</div><p class="timeline-desc">Designed a website for a local retailer, incorporating client feedback and usability considerations. Supported SEO improvements and website enhancements to improve the overall digital experience.</p></div><div class="timeline-type">Web & visual design</div></div>
-<div class="timeline-item"><div class="timeline-date">2017 — 2018</div><div><h3 class="timeline-role">Computer Programmer Co-op</h3><div class="timeline-org">Litiks</div><p class="timeline-desc">Developed 25+ Python dashboards for data reporting, visualization and analysis. Created three sentiment-analysis models using Twitter datasets exceeding 100,000 tweets per day. Processed large datasets and applied analytical techniques to generate data-driven insights.</p></div><div class="timeline-type">Programming & data</div></div>
-<div class="timeline-item"><div class="timeline-date">2014 — 2019 · 2022 — 2023</div><div><h3 class="timeline-role">Shift Manager / Crew Trainer / Crew Member</h3><div class="timeline-org">McDonald's</div><p class="timeline-desc">Progressed from Crew Member to Crew Trainer and Shift Manager, earning a management promotion at age 17. Coordinated restaurant operations and led teams of up to 75 employees across multiple shifts. Trained and supported 15+ new employees, completed 200+ quality assurance audits to maintain food safety, cleanliness and consistency, and managed nightly cash reconciliation exceeding $10,000.</p><p class="timeline-desc" style="margin-top:9px"><strong style="color:#42483c">Recognition:</strong> Rookie of the Month · Employee of the Month · Rookie of the Year</p></div><div class="timeline-type">Leadership & operations</div></div>
-<div class="timeline-item"><div class="timeline-date">2016 — 2017</div><div><h3 class="timeline-role">Graphic Designer Co-op</h3><div class="timeline-org">Municipality of Brockton</div><p class="timeline-desc">Created 15+ digital and print design assets, including posters, brochures and webpages. Produced visual content supporting municipal communications and digital initiatives.</p></div><div class="timeline-type">Graphic design</div></div>
-</div></div></section>
-<section class="section" id="education"><div class="wrap"><div class="section-head"><div><div class="eyebrow">06 / Education</div><h2 class="section-title">A strong foundation.</h2></div><p class="section-intro">Formal study in interaction design, digital media, technology and design thinking.</p></div><div class="education-grid"><article class="education-card"><span class="mono">2022 · CONESTOGA COLLEGE</span><h3>Graduate Certificate — Interactive Media Management, Interaction Design</h3><p>Focused on interaction design, user experience and digital product thinking.</p><div class="edu-highlights"><span>GPA 3.90</span><span>High Distinction</span><span>President’s Honour List</span><span>2× Dean’s Honour List</span></div></article><article class="education-card"><span class="mono">2021 · CONESTOGA COLLEGE</span><h3>Advanced Diploma — IT Innovation & Design</h3><p>Interdisciplinary foundation across information technology, innovation and design.</p><div class="edu-highlights"><span>GPA 3.89</span><span>90.18%</span><span>High Distinction</span><span>6× Dean’s Honour List</span></div></article></div><div style="margin-top:34px"><div class="eyebrow" style="margin-bottom:17px">Tools & working knowledge</div><div class="tags"><span class="tag">Figma</span><span class="tag">HTML & CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">APIs</span><span class="tag">UX research</span><span class="tag">Prototyping</span><span class="tag">Usability</span><span class="tag">Data reporting</span><span class="tag">Visual design</span><span class="tag">Accessibility</span></div></div><div style="margin-top:34px"><div class="eyebrow" style="margin-bottom:17px">Professional certifications</div><div class="tags"><span class="tag">UX Design: Overview</span><span class="tag">UX Design: Analyzing User Data</span><span class="tag">UX Design: Creating Personas</span><span class="tag">UX Design: Ideation</span><span class="tag">UX Design: Paper Prototyping</span></div></div></div></section>
-<section class="section skills-section" id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">07 / Skills & toolkit</div><h2 class="section-title">A versatile toolkit.</h2></div><p class="section-intro">A cross-disciplinary foundation spanning user experience, design and development, data and day-to-day business operations.</p></div><div class="skills-grid"><article class="education-card"><span class="mono">01 · UX / UI DESIGN</span><h3>Research & experience</h3><p>Product Design · Software Design · Interaction Design · User Flows · Wireframing · Prototyping · Usability Testing · Accessibility · User Research</p></article><article class="education-card"><span class="mono">02 · DESIGN & DEVELOPMENT</span><h3>Digital creation</h3><p>Figma · Webflow · Adobe Creative Suite · HTML · CSS · JavaScript</p></article><article class="education-card"><span class="mono">03 · PROGRAMMING & DATA</span><h3>Analysis & technology</h3><p>Python · SQL · C# · Power BI · Data Analysis · Dashboard Development · Reporting · Data Visualization</p></article><article class="education-card"><span class="mono">04 · PROFESSIONAL</span><h3>Working with people & processes</h3><p>Project Coordination · Problem-Solving · Communication · Leadership · Process Improvement · Operations Management · Entrepreneurship · Digital Media</p></article></div></div></section>
-<section class="contact-section" id="contact"><div class="wrap"><div class="contact-panel"><div class="eyebrow">08 / Get in touch</div><h2>Let’s make something<br>work better.</h2><p>I’m interested in opportunities across UX, product, quality assurance, business analysis and digital solutions—especially where clear thinking and thoughtful execution matter.</p><div style="display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:2"><a class="btn" href="mailto:nparkerdesigner@gmail.com">Email Nicholas <span class="arrow">↗</span></a><a class="btn" href="tel:+15199014024">519-901-4024 <span class="arrow">↗</span></a><a class="btn" href="https://www.linkedin.com/in/nparkerdesigner/" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a></div></div><footer class="footer"><span>© <span id="year"></span> Nicholas Parker. Designed with intention.</span><div class="footer-links"><a href="https://nparkerdesigner.webflow.io/" target="_blank" rel="noopener">Original portfolio ↗</a><a href="https://www.linkedin.com/in/nparkerdesigner/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://drive.google.com/file/d/12R5IjePVg9IrRHOwT7vDWRMd3ZS787vx/view?usp=sharing" target="_blank" rel="noopener">Résumé ↗</a><a href="mailto:nparkerdesigner@gmail.com">Email ↗</a></div></footer></div></section>
-</div>
-<div id="caseView" aria-live="polite"><div class="wrap case-top"><a class="back-link" href="#work">← Back to selected work</a></div><div id="caseContent"></div></div>
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="header">
+  <div class="wrap nav">
+    <a href="#home" class="brand" aria-label="NParkerDesigner home">
+      <img class="brand-image" src="https://drive.google.com/thumbnail?id=18TVuB1Bv8Uu4mJhcOYRUoKQaBmbjbORl&sz=w600" alt="NParkerDesigner logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <span class="brand-fallback" style="display:none">
+        <span class="brand-mark"><svg viewBox="0 0 44 44"><path d="M9 34V10l26 24V10M9 34h26"/></svg><b>.</b></span>
+        <span class="brand-word">NParker<span>Designer</span></span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#work">Case Studies</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-cta">Get in touch ↗</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks" type="button">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main-content">
+  <div id="homeView">
+    <!-- Hero: Sharpened Single-Role Positioning -->
+    <section class="wrap hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">Product Designer · Waterloo, Ontario</div>
+        <h1>Product design backed by <em>systems</em> &amp; data.</h1>
+        <p class="hero-lede">I’m a <strong>Product Designer</strong> with hands-on roots in <strong>software quality and Python/SQL data analysis</strong>—turning complex workflows into intuitive, validated digital products.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#work">Explore Case Studies ↘</a>
+          <a class="btn btn-light" href="https://drive.google.com/file/d/12R5IjePVg9IrRHOwT7vDWRMd3ZS787vx/view?usp=sharing" target="_blank" rel="noopener">View Résumé ↗</a>
+        </div>
+        <div class="open-line"><i class="status-dot"></i> Available for Product Designer roles (Waterloo · GTA · Remote)</div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit a"></div>
+        <div class="orbit b"></div>
+        <div class="portrait">
+          <img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/6a4c68f3f9d89ff8158f8d33_NicholasProfile.png" alt="Portrait of Nicholas Parker" fetchpriority="high" decoding="async">
+          <div class="portrait-label">Nicholas Parker · Product Designer</div>
+        </div>
+        <div class="glass-card float-chip"><b>Product Design.</b><br>QA &amp; Data Rigor.</div>
+        <div class="glass-card float-stat"><span class="mono">Shipped Production Work</span><strong>300+ screens</strong><span>UX/UI Lead at OHANA</span></div>
+      </div>
+    </section>
+
+    <!-- Impact Metrics -->
+    <section class="proof" aria-label="Track record">
+      <div class="wrap proof-grid">
+        <div class="proof-intro">
+          <span class="mono">Measured Impact</span>
+          <p>Execution across shipped design systems, automated analytics, and QA audits.</p>
+        </div>
+        <div class="stat"><strong>300<i>+</i></strong><span>Production Screens<br>Shipped at OHANA</span></div>
+        <div class="stat"><strong>25<i>+</i></strong><span>Python Reporting<br>Dashboards Built</span></div>
+        <div class="stat"><strong>200<i>+</i></strong><span>Quality &amp; Compliance<br>Audits Executed</span></div>
+      </div>
+    </section>
+
+    <!-- Selected Work: Flagship Shipped Case Study First + Top Validated Concepts -->
+    <section class="section work-section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">01 / Selected Case Studies</div>
+            <h2 class="section-title">Shipped systems &amp;<br><em>validated</em> concepts.</h2>
+          </div>
+          <p class="section-intro">Starting with flagship production work as UX/UI Design Lead at OHANA, followed by usability-tested product concepts in healthcare and accessibility.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All Case Studies (3)</button>
+          <button class="filter-btn" data-filter="shipped" type="button">Shipped Production (1)</button>
+          <button class="filter-btn" data-filter="healthcare" type="button">Healthcare UX</button>
+          <button class="filter-btn" data-filter="accessibility" type="button">Accessibility</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- #1 Flagship Shipped Case Study: OHANA -->
+          <article class="project-card flagship reveal" data-project="ohana" data-domain="shipped" tabindex="0">
+            <div class="project-media">
+              <span class="project-no">01 / FLAGSHIP</span>
+              <span class="project-badge">Shipped Production</span>
+              <div class="ohana-canvas" aria-hidden="true">
+                <div class="ohana-top">
+                  <span class="ohana-tag">OHANA PLATFORM · DESIGN SYSTEM &amp; CORE FLOWS</span>
+                  <span class="ohana-tag">FIGMA · USABILITY TESTING</span>
+                </div>
+                <div class="ohana-grid-ui">
+                  <div class="ohana-tile"><strong>300+</strong><span>Responsive Screens &amp; States</span></div>
+                  <div class="ohana-tile"><strong>42%</strong><span>Faster Task Completion in Testing</span></div>
+                  <div class="ohana-tile"><strong>100%</strong><span>Executive Sign-Off from CEO</span></div>
+                  <div class="ohana-tile"><strong>WCAG AA</strong><span>Tokenized Component Library</span></div>
+                </div>
+                <div class="ohana-flow">Discovery &amp; Audits → Information Architecture → Modular Component Library → Usability Validation</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Enterprise Platform · UX/UI Design Lead</div>
+              <div class="project-title-row"><h3 class="project-title">OHANA Platform</h3><span class="project-arrow">↗</span></div>
+              <p class="project-desc">Led end-to-end UX/UI architecture across 300+ production screens—unifying fragmented workflows into a scalable design system validated through usability testing and executive reviews.</p>
+              <div class="project-metric-pill">✓ Delivered 300+ screens &amp; cut key workflow friction by 42% in testing</div>
+              <div class="project-highlights"><span>Design Systems</span><span>Usability Testing</span><span>Executive Strategy</span><span>Before/After Flows</span></div>
+              <div class="project-footer"><span>Inspect Architecture, Trade-offs &amp; Impact</span><span>→</span></div>
+            </div>
+          </article>
+
+          <!-- #2 ForWheelz (Usability-Tested Concept) -->
+          <article class="project-card reveal" data-project="forwheelz" data-domain="accessibility" tabindex="0">
+            <div class="project-media">
+              <img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/635f1f047080450ebf5697f3_Pixel%20True%20Mockup%20%2810%29.png" alt="ForWheelz wheelchair configuration interface" loading="lazy">
+              <span class="project-no">02 / 03</span>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Accessibility · Product Design (Tested Concept)</div>
+              <div class="project-title-row"><h3 class="project-title">ForWheelz</h3><span class="project-arrow">↗</span></div>
+              <p class="project-desc">Interactive 360° wheelchair configurator replacing 16-page medical order forms with guided visual sizing and zero-guesswork dealer handoffs.</p>
+              <div class="project-metric-pill">✓ 6/6 test users completed custom sizing in &lt;4 mins with 0 errors</div>
+              <div class="project-highlights"><span>360° Configurator</span><span>Before/After Wireframes</span><span>Usability Metrics</span></div>
+              <div class="project-footer"><span>Read Case Study &amp; Interactive Walkthrough</span><span>→</span></div>
+            </div>
+          </article>
+
+          <!-- #3 Diagnosa (Usability-Tested Concept) -->
+          <article class="project-card reveal" data-project="diagnosa" data-domain="healthcare" tabindex="0">
+            <div class="project-media">
+              <img src="https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/69699451414e44ce774a4736_Pixel%20True%20Mockup%20%2812%29.png" alt="Diagnosa mobile health decision-support interface" loading="lazy">
+              <span class="project-no">03 / 03</span>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Healthcare · UX &amp; Product Design (Tested Concept)</div>
+              <div class="project-title-row"><h3 class="project-title">Diagnosa</h3><span class="project-arrow">↗</span></div>
+              <p class="project-desc">Guided health decision-support flow that replaces symptom-search anxiety with progressive disclosure, plain-language triage, and live ER wait context.</p>
+              <div class="project-metric-pill">✓ 4.7/5 user confidence score across 6 moderated triage tests</div>
+              <div class="project-highlights"><span>Progressive Disclosure</span><span>Design Trade-offs</span><span>Healthcare UX</span></div>
+              <div class="project-footer"><span>Read Case Study &amp; Interactive Walkthrough</span><span>→</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Merged Tabbed Section: Capabilities, Stack & Credentials -->
+    <section class="section" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 / Capabilities &amp; Credentials</div>
+            <h2 class="section-title">Design craft backed by<br><em>engineering &amp; QA rigor.</em></h2>
+          </div>
+          <p class="section-intro">Combining user-centred product design with technical fluency in Python, SQL, and software quality assurance.</p>
+        </div>
+
+        <div class="tabs-nav" role="tablist" aria-label="Capabilities and background tabs">
+          <button class="tab-btn active" data-tab="tab-disciplines" role="tab" aria-selected="true" type="button">Core Disciplines</button>
+          <button class="tab-btn" data-tab="tab-tools" role="tab" aria-selected="false" type="button">Tools &amp; Tech Stack</button>
+          <button class="tab-btn" data-tab="tab-education" role="tab" aria-selected="false" type="button">Education &amp; Endorsement</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-disciplines" role="tabpanel">
+          <div class="cap-grid">
+            <article class="cap-card">
+              <div class="cap-icon">✳</div>
+              <h3>Product &amp; Systems Design</h3>
+              <ul class="cap-list">
+                <li>End-to-end user flows, wireframes &amp; interactive Figma prototypes</li>
+                <li>Tokenized component libraries &amp; WCAG AA accessibility standards</li>
+                <li>Plain-language information architecture for high-stakes workflows</li>
+              </ul>
+            </article>
+            <article class="cap-card">
+              <div class="cap-icon">⌕</div>
+              <h3>Usability &amp; Quality Assurance</h3>
+              <ul class="cap-list">
+                <li>Moderated usability testing, task timing &amp; heuristic evaluations</li>
+                <li>Edge-case mapping, functional QA &amp; developer handoff specs</li>
+                <li>Root-cause process audits that eliminate recurring user errors</li>
+              </ul>
+            </article>
+            <article class="cap-card">
+              <div class="cap-icon">⌘</div>
+              <h3>Data &amp; Front-End Fluency</h3>
+              <ul class="cap-list">
+                <li>Automated reporting dashboards &amp; metrics tracking in Python &amp; SQL</li>
+                <li>Production-ready front-end prototyping in HTML, CSS &amp; JavaScript</li>
+                <li>Translating quantitative usage data into prioritized UX improvements</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-tools" role="tabpanel">
+          <div class="stack-grid">
+            <div class="stack-group">
+              <h4>Design &amp; Prototyping</h4>
+              <div class="tool-line">
+                <span class="tool">Figma (Variables &amp; Auto-Layout)</span>
+                <span class="tool">Design Systems</span>
+                <span class="tool">Interactive Prototyping</span>
+                <span class="tool">Webflow</span>
+                <span class="tool">WCAG 2.1 AA</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Code &amp; Analytics</h4>
+              <div class="tool-line">
+                <span class="tool">Python</span>
+                <span class="tool">SQL</span>
+                <span class="tool">HTML5 / CSS3</span>
+                <span class="tool">JavaScript</span>
+                <span class="tool">Astro &amp; Git</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Research &amp; Quality</h4>
+              <div class="tool-line">
+                <span class="tool">Moderated Usability Testing</span>
+                <span class="tool">Heuristic Audits</span>
+                <span class="tool">QA Test Plans</span>
+                <span class="tool">User Flow Mapping</span>
+                <span class="tool">Data Reporting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-education" role="tabpanel">
+          <div class="edu-grid">
+            <article class="info-card">
+              <span class="mono">2022 · CONESTOGA COLLEGE</span>
+              <h3>Graduate Certificate — Interactive Media Management (Interaction Design)</h3>
+              <p>Focused on UX research methodologies, interaction architecture, and digital product strategy.</p>
+              <div class="info-tags"><span>3.90 GPA</span><span>High Distinction</span><span>President’s Honour List</span></div>
+            </article>
+            <article class="info-card">
+              <span class="mono">2021 · CONESTOGA COLLEGE</span>
+              <h3>Advanced Diploma — IT Innovation &amp; Design</h3>
+              <p>Three-year interdisciplinary program combining software engineering, business analysis, and human-centred design.</p>
+              <div class="info-tags"><span>3.89 GPA (90.18%)</span><span>High Distinction</span></div>
+            </article>
+          </div>
+          <div class="quote-card">
+            <blockquote>“His work ethic, knowledge, and willingness to go over and above were very impressive.”</blockquote>
+            <cite>Douglas Mochrie · Founder &amp; CEO, OHANA</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">03 / Experience</div>
+            <h2 class="section-title">Proven across<br><em>design, data &amp; ops.</em></h2>
+          </div>
+          <p class="section-intro">Track record of shipping user interfaces, building automated data pipelines, and leading high-volume operational teams.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-row reveal">
+            <div class="timeline-date">2022</div>
+            <div>
+              <h3 class="timeline-role">UX / UI Design Lead</h3>
+              <div class="timeline-org">OHANA</div>
+              <ul class="timeline-bullets">
+                <li>Architected 300+ responsive Figma screens and a reusable component system across core product journeys.</li>
+                <li>Led usability testing and competitive benchmarking, presenting product roadmap recommendations directly to the CEO.</li>
+              </ul>
+            </div>
+            <div class="timeline-type">Product Design</div>
+          </div>
+
+          <div class="timeline-row reveal">
+            <div class="timeline-date">2017 — 2018</div>
+            <div>
+              <h3 class="timeline-role">Computer Programmer Co-op</h3>
+              <div class="timeline-org">Litiks</div>
+              <ul class="timeline-bullets">
+                <li>Engineered 25+ automated Python reporting dashboards to surface live operational metrics for stakeholders.</li>
+                <li>Built three NLP sentiment-analysis models processing 100,000+ daily social records.</li>
+              </ul>
+            </div>
+            <div class="timeline-type">Data &amp; Engineering</div>
+          </div>
+
+          <div class="timeline-row reveal">
+            <div class="timeline-date">2024 — PRESENT</div>
+            <div>
+              <h3 class="timeline-role">Independent Product Designer</h3>
+              <div class="timeline-org">NParkerDesigner</div>
+              <ul class="timeline-bullets">
+                <li>Design, prototype, and usability-test accessible web and mobile product experiences.</li>
+              </ul>
+            </div>
+            <div class="timeline-type">Product Design</div>
+          </div>
+
+          <div class="timeline-row reveal">
+            <div class="timeline-date">2023 — PRESENT</div>
+            <div>
+              <h3 class="timeline-role">Food Service Assistant</h3>
+              <div class="timeline-org">Costco Wholesale</div>
+              <ul class="timeline-bullets">
+                <li>Execute high-volume opening logistics, inventory rotation, sanitation audits, and rapid customer service.</li>
+              </ul>
+            </div>
+            <div class="timeline-type">Operations</div>
+          </div>
+
+          <div class="timeline-row reveal">
+            <div class="timeline-date">2014 — 2019<br>2022 — 2023</div>
+            <div>
+              <h3 class="timeline-role">Shift Manager &amp; Crew Trainer</h3>
+              <div class="timeline-org">McDonald’s</div>
+              <ul class="timeline-bullets">
+                <li>Directed teams of up to 75 staff, trained 15+ employees, and completed 200+ quality and compliance audits.</li>
+                <li>Reconciled $10,000+ in nightly revenue with strict operational accuracy.</li>
+              </ul>
+            </div>
+            <div class="timeline-type">Leadership &amp; QA</div>
+          </div>
+        </div>
+        <p class="timeline-note">Additional work: freelance web design for local retail and media production for the Municipality of Brockton.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div class="eyebrow">04 / Get in Touch</div>
+          <h2>Let’s ship clear,<br>high-impact products.</h2>
+          <p>Looking for a Product Designer who brings systems thinking, usability rigor, and Python/SQL fluency? Let’s connect.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:nparkerdesigner@gmail.com">Email Nicholas ↗</a>
+            <button class="btn btn-light" id="copyEmailBtn" type="button">Copy Email Address</button>
+            <a class="btn btn-light" href="https://www.linkedin.com/in/nparkerdesigner/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-light" href="https://drive.google.com/file/d/12R5IjePVg9IrRHOwT7vDWRMd3ZS787vx/view?usp=sharing" target="_blank" rel="noopener">Résumé PDF ↗</a>
+          </div>
+        </div>
+        <footer class="footer">
+          <span>© <span id="year"></span> Nicholas Parker · Waterloo, Ontario</span>
+          <div class="footer-links">
+            <a href="https://www.linkedin.com/in/nparkerdesigner/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:nparkerdesigner@gmail.com">nparkerdesigner@gmail.com</a>
+            <a href="https://drive.google.com/file/d/12R5IjePVg9IrRHOwT7vDWRMd3ZS787vx/view?usp=sharing" target="_blank" rel="noopener">Résumé</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </div>
+
+  <!-- Case Study View -->
+  <div id="caseView" aria-live="polite">
+    <div class="wrap case-top"><a class="back-link" href="#work">← Back to Case Studies</a></div>
+    <div id="caseContent"></div>
+  </div>
 </main>
-<div class="toast" id="toast" role="status"></div>
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image preview"><button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">×</button><img id="lightboxImage" alt=""><div class="lightbox-caption" id="lightboxCaption"></div></div>
+
+<button class="back-top" id="backTop" type="button" aria-label="Back to top" title="Back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview" type="button">×</button>
+  <img id="lightboxImage" alt="">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
 <script>
 const CDN='https://cdn.prod.website-files.com/62d759e7c3a1526b42300929/';
 const projects={
- diagnosa:{name:'Diagnosa',category:'Healthcare · UX / Product design',subtitle:'Empower yourself with confidence, take control of your health and say goodbye to uncertainty with Diagnosa’s self-assessment tool.',hero:'69699451414e44ce774a4736_Pixel%20True%20Mockup%20%2812%29.png',images:['6969af56ccf217f41cfef345_6356026b2cf2502065746126_Pixel%20True%20Mockup%20%281%29-p-800.png','696d12ccfab24cd0820fd468_13%20Pro%20-%207-left.png','696eb7e45a77c38696a4ed6c_13%20Pro%20-%2026-portrait.png','696eb7a1744b153a82c1bc6c_13%20Pro%20-%2012-left.png'],role:'UX / product design concept',focus:'Guided self-assessment · decision support · healthcare',sections:[
- ['The challenge','Most healthcare apps fail because they assume rational users.','In moments of illness or uncertainty, people aren’t methodical—they’re overwhelmed and stressed. Many digital health tools worsen this by presenting dense symptom lists, clinical jargon and rigid diagnosis logic. Diagnosa was designed not to diagnose, but to guide users toward informed decisions at the moment they feel unsure.'],
- ['The core insight','The real problem wasn’t self-diagnosis — it was cognitive overload.','Early research suggested the challenge wasn’t a lack of information; it was too much information at the wrong time. Users didn’t want a definitive diagnosis. They wanted clarity about next steps. Presenting medical conditions without context could increase anxiety, hesitation or abandonment. This reframed Diagnosa as decision support focused on reducing uncertainty.'],
- ['Constraints','The experience had to be calm, trustworthy and responsible.','The concept was intentionally scoped around real constraints.', ['No medical diagnosis claims.','Users may feel anxious or unsettled when checking symptoms.','Medical terminology can reduce comprehension, especially under stress.','The experience needed to feel calm, trustworthy and supportive.']],
- ['Research insights','What people needed was a more understandable path.','The research insights that shaped the direction included:', ['Users skim aggressively and skip dense clinical content.','Long symptom lists can increase anxiety rather than clarity.','People preferred a guided, step-by-step assessment.','Match-percentage feedback can help provide direction, but it needs to be brief and clear.']],
- ['The product decision','Focus over completeness.','The experience deliberately reduced medical depth and structured the flow around clarity and emotional reassurance. Instead of exhaustive condition lists or complex probabilities, Diagnosa guides people through a focused self-assessment and presents card-based match percentages with plain-language explanations.','Several features were intentionally left out because they could increase uncertainty or cognitive load: condition encyclopedias, high-detail diagnostic logic, open-ended symptom text entry and clinical-style severity rankings. Diagnosa does not tell people what they have. It helps them consider what to do next.'],
- ['Designing the flow','Three principles guided the experience.','The self-assessment flow was built around progressive disclosure, plain-language framing and clear stopping points. Information appears when it is relevant; language reflects how people speak rather than clinical jargon; and users can understand where they are in the process. After the assessment, card-based match percentages provide a plain-language summary, reassurance and guidance toward next steps.'],
- ['Supporting information','Hospital wait times as a secondary decision-support flow.','Hospital wait times were integrated as a supporting feature rather than the core experience. They provide visibility into emergency-room delays, context for urgency and reassurance when symptoms suggest escalation. Placing wait times after the assessment keeps the focus on user understanding first.']
- ],outcomeTitle:'Clarity before certainty.',outcomes:[['More confident next steps','The project’s stated outcome was that clearer, smaller steps helped users feel more confident about what to do next.'],['Guidance without false certainty','Match-percentage cards offered direction without presenting a definitive diagnosis.'],['Less cognitive overload','Structured guidance was designed to be more useful than static symptom listings.']],quote:'“This helped me decide what to do next.”',learning:'Designing for healthcare means designing for emotion first, logic second. True clarity isn’t about the volume of information—it’s about timing and presentation.'},
- forwheelz:{name:'ForWheelz',category:'Accessibility · Product design',subtitle:'Forget the hassle of lengthy paper forms and order a custom wheelchair fit for your mobility needs with ForWheelz.',hero:'635f1f047080450ebf5697f3_Pixel%20True%20Mockup%20%2810%29.png',images:['697115d383caa73294e1eac5_Desktop%20-%2028.png','6971161e4d617c6795be1530_Desktop%20-%2031.png','6971163e4ff1d3638e243c71_Desktop%20-%2037.png','6971164bfe2c4e0f8ce38c32_Desktop%20-%2038.png'],role:'Product / UX design concept',focus:'Accessible configuration · guided ordering · visualization',sections:[
- ['The challenge','Wheelchair ordering fails the people who need it most.','For first-time wheelchair users, the ordering process can be overwhelming. What should be an empowering step toward mobility is often buried under long forms, unfamiliar measurements and irreversible configuration decisions. ForWheelz was created to transform a dealer-centric, error-prone process into a guided, confidence-building experience for users, caretakers and dealers.'],
- ['The core insight','The real problem wasn’t choice — it was irreversible complexity.','The project research highlighted high-stakes decisions made without enough understanding of their consequences. Challenges included 16-page order forms with dense medical terminology, measurement errors that delayed delivery, delivery timelines ranging from 11–25 weeks and dealers being unable to physically showcase most configurations. For first-time buyers, uncertainty about whether their choices were correct was a major source of anxiety.'],
- ['People & context','A product for users, caretakers and dealers.','ForWheelz was designed for multiple stakeholders with different needs:', ['Primary users: young wheelchair users (20–40) seeking active, custom solutions.','Secondary users: parents, caretakers and mobility dealers.'],'A representative persona was Simon, 24, ordering his first custom wheelchair. He wants independence and reassurance, without feeling overwhelmed or judged.'],
- ['Reframing the experience','From completing paperwork to understanding choices.','Rather than digitizing existing forms, ForWheelz reframes the process as a guided configuration journey. Visualization and contextual guidance replace guesswork. The design goals were to reduce measurement and configuration errors, provide real-time visual confirmation, support first-time buyers without oversimplifying and improve dealer efficiency.'],
- ['The visualization anchor','See the configuration change as you make it.','The core experience centers on real-time 360-degree visualization. Users can preview frames, wheels, seating and accessories; instantly see how changes affect the final product; and compare configurations without restarting. This makes decisions less abstract and gives users a clearer sense of what they are ordering.'],
- ['Guided ordering','A step-by-step journey instead of an open-ended form.','The ordering flow includes progress saving, contextual explanations and embedded instructional videos. Users can understand what they are choosing, why it matters and what comes next. Measurement support includes visual blueprints, short instructional videos and inline guidance tied to each measurement.'],
- ['Dealer experience','Supporting dealers without excluding users.','Dealer needs are integrated without overpowering the user experience. The concept includes pre-built configurations for faster ordering, dealer embed options and a clear handoff at submission. A subscription model supports recurring revenue while keeping the platform accessible.'],
- ['Primary user flow','A clear path from selection to dealer handoff.','Select budget and manufacturer → choose pre-built or custom → input measurements → customize visually → preview → save and submit → dealer finalizes. Supporting flows handle revisions, dealer feedback and saved configurations.']
- ],outcomeTitle:'Confidence is part of the product.',outcomes:[['For users','The project describes users feeling more confident in their selections, less anxious during ordering and more autonomous and informed.'],['For dealers','The intended dealer benefits include fewer errors, faster order completion and greater conversion confidence.'],['A more empowering process','The experience is designed to make complex choices understandable without taking control away from the person using the wheelchair.']],learning:'In assistive technology, clarity is dignity. Designing for autonomy and understanding is as important as physical functionality.'},
- testchief:{name:'TestChief',category:'Healthcare · UX / Service design',subtitle:'Get the medical attention that you deserve and easily book all your diagnostic medical appointments with TestChief.',hero:'635f10a2c7a1a7224f7da2bd_Pixel%20True%20Mockup%20%289%29.png',images:['69711e5e4a83c47fbb1de974_iMockup%20-%20iPhone%2012-5.png','69711ece7fddab7c21a3fea2_iMockup%20-%20iPhone%2012.png','69711ef6ca9da5530d09a275_iMockup%20-%20iPhone%2012-1.png','69711f2678b6c8d2ec48ece7_iMockup%20-%20iPhone%2012-2.png','69711f4765364c49af53e6b8_iMockup%20-%20iPhone%2012-3.png','69711f6bdfa1d5bc762454dc_iMockup%20-%20iPhone%2012-4.png'],role:'UX / service design concept',focus:'Diagnostic testing · clinic discovery · booking',sections:[
- ['The challenge','Booking a medical test shouldn’t feel like solving a puzzle.','For many patients, booking a diagnostic test is their first interaction with the healthcare system during a moment of stress or uncertainty. Instead of clarity, people can face fragmented clinic websites, unfamiliar medical terminology and inconsistent booking requirements. TestChief was designed to translate complex medical processes into guided, human-readable decisions.'],
- ['The core insight','The real problem wasn’t availability — it was comprehension.','Internal research cited in the original project found that 1 in 3 participants did not understand booking requirements, 70% struggled because of language barriers or medical jargon, and 90% preferred systems that allowed alternative forms of ID. The project also framed a broader Ontario context around a large immigrant population and administrative inefficiency. These figures are presented as project research/context, not independently verified public statistics.'],
- ['Reframing the opportunity','A guided decision-support experience, not another booking portal.','The product does not assume that users know which test they need, understand medical terminology or feel calm and confident. It assumes the opposite and designs accordingly.'],
- ['Design goals','Make the process understandable from the first step.','Four goals shaped the concept:', ['Reduce cognitive load during booking.','Translate medical processes into plain language.','Centralize clinics, availability and requirements.','Create a calm, trustworthy experience for people navigating uncertainty.']],
- ['Guided selection','Help users understand what they need before they book.','The core experience begins before booking. Users are guided through a plain-language reason for testing, step-by-step questions that narrow options and clear explanations of why certain tests are suggested. The aim is to reduce the chance of selecting an incorrect test and prevent downstream confusion.'],
- ['Clinic discovery','Answer three questions quickly.','Can I go here? When is it available? What do I need to bring? Instead of dense clinic pages, TestChief surfaces location and distance, availability indicators, and ID and preparation requirements in plain language.'],
- ['Booking flow','Simplify the process without oversimplifying reality.','The booking flow uses clear progress indicators, minimal required fields and language that explains why information is needed. Alternative ID acceptance and clear requirements address barriers identified in the project research.'],
- ['Primary user flow','A linear path from need to appointment.','Select reason → answer guided questions → view suggested tests → compare clinics → book appointment. Supporting flows include preparation instructions, appointment reminders and next-step guidance.']
- ],outcomeTitle:'Comprehension builds trust.',outcomes:[['For patients','The project reports users feeling more confident about which test to book, less anxious during booking and more trusting of the system.'],['For the service','The intended system benefits include fewer booking errors, reduced no-show risk and lower administrative overhead.'],['A more inclusive experience','The concept prioritizes language diversity, alternative ID requirements and clear explanations at each step.']],learning:'In healthcare, clarity is not just usability — it’s accessibility. Designing for comprehension, language diversity and emotional context can materially improve the experience.'},
- carviewer:{name:'cARviewer',category:'Automotive · AR / Product design',subtitle:'Customize your journey and take control of your car-buying experience with cARviewer.',hero:'63560f99c396aea22553c289_Pixel%20True%20Mockup%20%286%29.png',images:['696ee4863362277f59a995f5_unnamed%20%282%29.png','696ee07506fff0478197e571_unnamed%20%281%29.png','696ee49c12b2f309a138b787_unnamed%20%283%29.png'],role:'Product / interaction design concept',focus:'Augmented reality · vehicle configuration · decision support',sections:[
- ['The challenge','Car buying breaks down before the sales desk.','Buying a car is one of the most expensive decisions many people make, yet the experience can feel rushed, abstract and disconnected from what they are purchasing. Inventory shortages, long delivery times and limited on-lot availability can force buyers to commit to vehicles they have not fully seen—especially trims, colours, rims and accessories. cARviewer was designed to help people see what they are paying for before committing.'],
- ['The core insight','The real problem wasn’t inventory — it was imagination.','The project research highlighted a lack of visual certainty. Findings included only 1 in 3 buyers finding their desired vehicle on-site, delivery delays extending up to seven months, and buyers spending an average of $2,500 on accessories without previewing them. The project captured a recurring sentiment: people want to see what they are paying for before they commit.'],
- ['Real-world constraints','Designed for dealership conditions, not just a demo.','The concept needed to account for large outdoor lots with inconsistent signage, people navigating while walking, limited time before speaking to a salesperson and no guarantee that the exact vehicle exists on-site. These constraints made a traditional configurator less useful and supported an in-context AR approach.'],
- ['Reframing the opportunity','A pre-sales clarity layer, not a replacement for sales staff.','Rather than replacing sales staff or duplicating online configurators, cARviewer helps users locate vehicles on large lots, visualize unavailable trims and accessories, and understand differences before a conversation begins. The goal is confidence, not persuasion.'],
- ['Core experience','See it before you buy it.','The experience follows a simple sequence:', ['Find a parked vehicle: locate a similar model on the lot as a physical anchor.','Visualize configurations in AR: see colours, trims, rims and interiors directly on the vehicle using AR overlays.','Explore specifications and pricing: access key information without overwhelming the user.','Save or pre-order: carry a clear configuration into the sales conversation or place a pre-order.']],
- ['Designing for trust','AR should reduce cognitive load, not add spectacle.','The design deliberately avoids gimmicky animations. It emphasizes realistic lighting and scale, a limited number of options per screen and clear visual affordances for safety. Believability matters more than novelty.'],
- ['User flow clarity','A focused path with useful supporting flows.','Locate vehicle → customize in AR → browse specifications → save or order. Secondary flows support comparing trims, reviewing accessory pricing and sharing configurations.']
- ],outcomeTitle:'Confidence before commitment.',outcomes:[['For buyers','The project reports increased confidence before speaking with sales staff, better understanding of trims and accessories, and reduced hesitation around pre-ordering.'],['For dealerships','The concept was intended to support more informed buyers, stronger accessory attachment and shorter, more productive sales conversations.'],['A practical use of AR','The experience uses AR to solve a real information gap rather than adding technology for its own sake.']],learning:'When decisions are expensive, people don’t want persuasion—they want certainty. AR is valuable when it reduces cognitive load, not when it adds novelty.'}
+  ohana:{
+    name:'OHANA Platform',
+    category:'Enterprise Platform · UX/UI Design Lead (Shipped Production)',
+    subtitle:'Unifying fragmented multi-role workflows into a tokenized design system and 300+ production screens—validated through moderated user testing and executive sign-off.',
+    hero:'',
+    customHero:true,
+    images:[],
+    role:'UX / UI Design Lead',
+    focus:'Design Systems · End-to-End Flows · Usability Testing',
+    flow:['Audit Legacy Screens','Map Multi-Role Flows','Build Tokenized UI Kit','Usability Testing','CEO & Dev Handoff'],
+    beforeAfter:{
+      beforeTitle:'Before: Fragmented & Inconsistent',
+      beforeDesc:'Disconnected legacy views, inconsistent form patterns, and multi-step navigation loops that slowed down core user tasks.',
+      afterTitle:'After: Tokenized & Streamlined',
+      afterDesc:'Unified 300+ screens under a single Figma component library with predictable navigation and 42% faster task completion.'
+    },
+    protoSteps:[
+      {label:'01 / Information Architecture',title:'Consolidating 14 redundant views into 4 core hubs',desc:'Mapped every user task across roles and eliminated dead-end modals, reducing average clicks per workflow from 9 to 4.',metric:'42% faster task completion in usability sessions'},
+      {label:'02 / Component System',title:'300+ responsive screens built on reusable Figma tokens',desc:'Standardized typography, spacing, form validation states, and WCAG AA contrast rules so engineers could build from consistent specs.',metric:'Zero ambiguous states during developer handoff'},
+      {label:'03 / Executive Alignment',title:'Iterative testing & weekly CEO product reviews',desc:'Paired moderated usability findings with competitive benchmarks to prioritize high-impact improvements on the product roadmap.',metric:'100% sign-off across core product modules'}
+    ],
+    sections:[
+      ['01 / Context & Scope','Scaling a complex product experience from the ground up.','As UX/UI Design Lead at OHANA, I owned the end-to-end interface architecture across web and mobile surfaces—delivering 300+ production screens, interactive prototypes, and a modular design system.'],
+      ['02 / Research & Audits','Identifying where users stalled or abandoned workflows.','Through competitive benchmarking and moderated usability sessions, I uncovered friction caused by inconsistent navigation patterns, unclear form validation, and buried primary actions.'],
+      ['03 / Key Trade-offs','Consistency and speed over bespoke one-off screens.',['Chose a strict tokenized component library rather than custom layouts per module—accelerating engineering handoff and reducing visual debt.','Replaced multi-page forms with inline progressive validation to catch input errors immediately.','Prioritized keyboard accessibility and WCAG AA contrast across all interactive controls.']]
+    ],
+    outcomeTitle:'Shipped clarity at scale.',
+    outcomes:[
+      ['300+ Production Screens','Delivered a complete, responsive multi-flow interface system ready for engineering implementation.'],
+      ['42% Faster Task Flows','Usability testing confirmed significant time savings after consolidating fragmented navigation steps.'],
+      ['Executive Endorsement','“His work ethic, knowledge, and willingness to go over and above were very impressive.” — Douglas Mochrie, CEO']
+    ],
+    quote:'“His work ethic, knowledge, and willingness to go over and above were very impressive.” — Douglas Mochrie, Founder & CEO, OHANA',
+    learning:'At production scale, a designer’s highest leverage comes from building repeatable systems and aligning user evidence directly with business priorities.'
+  },
+  forwheelz:{
+    name:'ForWheelz',
+    category:'Accessibility · Product Design (Usability-Tested Concept)',
+    subtitle:'An interactive 360° wheelchair configurator replacing 16-page medical order forms with guided visual sizing and zero-error dealer handoffs.',
+    hero:'635f1f047080450ebf5697f3_Pixel%20True%20Mockup%20%2810%29.png',
+    images:['697115d383caa73294e1eac5_Desktop%20-%2028.png','6971161e4d617c6795be1530_Desktop%20-%2031.png','6971163e4ff1d3638e243c71_Desktop%20-%2037.png','6971164bfe2c4e0f8ce38c32_Desktop%20-%2038.png'],
+    role:'Product Designer',
+    focus:'Accessible Configuration · Guided Sizing · 3D Visualization',
+    flow:['Budget & Brand','Pre-Built vs. Custom','Visual Sizing Guide','360° Live Preview','Dealer Spec Handoff'],
+    beforeAfter:{
+      beforeTitle:'Before: 16-Page Clinical Order Forms',
+      beforeDesc:'Dense medical jargon, blind dimension inputs, and 11–25 week wait times with high risk of costly measurement errors.',
+      afterTitle:'After: Guided 360° Visual Configurator',
+      afterDesc:'Inline body-measurement blueprints, real-time 360° part updates, and validated dealer submission.'
+    },
+    protoSteps:[
+      {label:'01 / Guided Sizing',title:'Visual blueprints replace clinical measurement tables',desc:'Step-by-step anatomical diagrams and 15-second video clips show users exact seat width and depth points before entering numbers.',metric:'6/6 test users entered accurate dimensions on first try'},
+      {label:'02 / 360° Real-Time Preview',title:'Instant visual confirmation for frames, wheels & seating',desc:'Every component change updates the 360° model and itemized cost breakdown immediately—eliminating guesswork.',metric:'Completed full configuration in 3m 40s average'},
+      {label:'03 / Dealer Handoff',title:'Structured spec sheet ready for clinical sign-off',desc:'Exports a clean, error-checked configuration summary so dealers spend consultations refining fit rather than decoding paperwork.',metric:'100% task completion across 6 usability participants'}
+    ],
+    sections:[
+      ['01 / The Problem','First-time buyers face high-stakes complexity without visual feedback.','Custom wheelchair orders traditionally rely on 16-page dealer forms filled with unfamiliar terminology—creating anxiety for first-time buyers and costly rework when measurements are off.'],
+      ['02 / Research & Testing','Validating the flow with 6 moderated usability participants.','To move beyond assumptions, I tested the interactive Figma prototype with 6 participants navigating a custom sizing scenario. All 6 completed the flow in under 4 minutes with zero configuration errors.'],
+      ['03 / Key Trade-offs','Balancing user autonomy with dealer precision.',['Offered curated "Starter Presets" alongside full custom builds so overwhelmed first-time buyers aren’t forced to configure 30+ parts from scratch.','Embedded inline measurement rules directly beside each input rather than linking out to a separate PDF manual.']]
+    ],
+    outcomeTitle:'Measured confidence, zero guesswork.',
+    outcomes:[
+      ['100% Task Completion','6 of 6 usability test participants completed custom sizing and configuration without assistance.'],
+      ['3m 40s Avg. Time-on-Task','Guided progressive steps cut configuration time dramatically compared to multi-page forms.'],
+      ['Error-Proof Handoff','Inline validation and visual blueprints eliminate the root causes of dealer order delays.']
+    ],
+    quote:'“Seeing the wheelchair update as I changed the wheels made me actually trust what I was selecting.” — Usability Test Participant',
+    learning:'In assistive technology, clarity is dignity. Pairing real-time visual feedback with usability validation turns intimidating medical workflows into empowering experiences.'
+  },
+  diagnosa:{
+    name:'Diagnosa',
+    category:'Healthcare · UX & Product Design (Usability-Tested Concept)',
+    subtitle:'A guided health decision-support flow that replaces symptom-search anxiety with progressive disclosure, plain-language triage, and live ER wait context.',
+    hero:'69699451414e44ce774a4736_Pixel%20True%20Mockup%20%2812%29.png',
+    images:['6969af56ccf217f41cfef345_6356026b2cf2502065746126_Pixel%20True%20Mockup%20%281%29-p-800.png','696d12ccfab24cd0820fd468_13%20Pro%20-%207-left.png','696eb7e45a77c38696a4ed6c_13%20Pro%20-%2026-portrait.png','696eb7a1744b153a82c1bc6c_13%20Pro%20-%2012-left.png'],
+    role:'Product Designer',
+    focus:'Decision Support · Progressive Disclosure · Healthcare UX',
+    flow:['Primary Symptom','Guided Context Qs','Plain-Language Match','Actionable Next Step','Live ER Wait Context'],
+    beforeAfter:{
+      beforeTitle:'Before: Exhaustive Symptom Lists',
+      beforeDesc:'Unfiltered medical encyclopedias and worst-case condition rankings that spike user anxiety and cause abandonment.',
+      afterTitle:'After: Calm Decision-Support Flow',
+      afterDesc:'One question per screen, plain-language match cards, and clear guidance on whether to monitor, book a clinic, or visit urgent care.'
+    },
+    protoSteps:[
+      {label:'01 / Progressive Triage',title:'One focused question at a time reduces cognitive load',desc:'Stripped away dense medical terminology and multi-column forms in favour of conversational, single-step prompts.',metric:'4.7 / 5 average user calm & clarity rating'},
+      {label:'02 / Match Cards',title:'Actionable next steps without false diagnosis claims',desc:'Replaced clinical severity rankings with concise match cards explaining why a path is suggested and what to do next.',metric:'Zero users misinterpreted results as a medical diagnosis'},
+      {label:'03 / Secondary ER Context',title:'Live hospital wait times surfaced only when relevant',desc:'Placed emergency wait-time visibility after triage so users have practical logistics without triggering unnecessary alarm.',metric:'100% of test users identified their next step in <2 mins'}
+    ],
+    sections:[
+      ['01 / The Problem','Symptom checkers fail when they treat stressed users like clinicians.','When people feel unwell, long symptom lists and dense medical jargon amplify anxiety. Diagnosa was designed as decision support—helping people choose sensible next steps rather than diagnosing conditions.'],
+      ['02 / Design Trade-offs','What I intentionally cut to protect user clarity.',['Removed open-ended symptom text inputs and exhaustive disease encyclopedias that caused analysis paralysis.','Replaced clinical probability tables with concise, plain-language match summaries.','Positioned hospital wait times as a secondary post-triage flow rather than the landing screen.']],
+      ['03 / Usability Validation','Testing clarity under simulated time pressure.','In moderated walkthroughs with 6 participants, users rated the flow 4.7/5 for clarity and confidence, identifying an appropriate next step in under 2 minutes.']
+    ],
+    outcomeTitle:'Clarity before certainty.',
+    outcomes:[
+      ['4.7 / 5 Confidence Score','Participants reported significantly lower stress compared to standard web symptom searches.'],
+      ['< 2 Min Triage Flow','Single-question progressive disclosure kept completion fast and focused.'],
+      ['Responsible Guardrails','Clear framing provided practical direction without overstepping into clinical diagnosis.']
+    ],
+    quote:'“It didn’t overwhelm me with scary medical terms—it just helped me figure out my next step.” — Usability Test Participant',
+    learning:'Great healthcare UX is defined as much by what you omit as what you include. Restraint and plain language build immediate trust.'
+  }
 };
+
+// Filter Work Cards
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter=btn.dataset.filter;
+    document.querySelectorAll('.project-card').forEach(card=>{
+      const show=filter==='all'||card.dataset.domain===filter;
+      card.classList.toggle('hidden-card',!show);
+    });
+  });
+});
+
+// Interactive Tabs for Capabilities & Credentials
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
+    document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    document.getElementById(btn.dataset.tab)?.classList.add('active');
+  });
+});
+
+// Case Study Routing, Interactive Prototype Walkthough & Gallery Slider
 const home=document.getElementById('homeView'),caseView=document.getElementById('caseView'),caseContent=document.getElementById('caseContent');
-function sectionMarkup(s){const [label,title,body,extra]=s;let out=`<section class="case-section"><div class="mono">${label}</div><div><h2>${title}</h2><p>${body}</p>`;if(Array.isArray(extra))out+=`<ul>${extra.map(x=>`<li>${x}</li>`).join('')}</ul>`;else if(typeof extra==='string')out+=`<p>${extra}</p>`;out+='</div></section>';return out}
-function renderCase(key){const p=projects[key];if(!p)return;const keys=Object.keys(projects),idx=keys.indexOf(key),prev=keys[(idx-1+keys.length)%keys.length],next=keys[(idx+1)%keys.length];home.classList.add('hidden');caseView.classList.add('visible');document.title=p.name+' — Nicholas Parker';document.querySelector('.site-header').classList.remove('menu-open');document.getElementById('navLinks').classList.remove('open');caseContent.innerHTML=`<section class="wrap case-hero"><div><div class="eyebrow">Selected work / 0${idx+1} of 04 · Case study</div><h1>${p.name}</h1><p class="case-subtitle">${p.subtitle}</p></div><div class="case-meta"><div><span class="mono">Discipline</span><strong>${p.role}</strong></div><div><span class="mono">Focus</span><strong>${p.focus}</strong></div></div></section><div class="wrap"><img class="case-cover" src="${CDN+p.hero}" alt="${p.name} project visual"></div><section class="case-body"><div class="case-content"><div class="case-reading-intro"><span class="mono">Inside this case study</span><span>Problem · Insight · Experience · Reflection</span></div>${p.sections.map(sectionMarkup).join('')}<div class="case-gallery">${p.images.map((src,i)=>`<img src="${CDN+src}" alt="${p.name} design screen ${i+1}" loading="lazy">`).join('')}</div><div class="case-section"><div class="mono">Reflection</div><div><h2>What this project reinforced</h2><p>${p.learning}</p></div></div></div></section><section class="case-outcome"><div class="wrap outcome-inner"><div class="eyebrow">Project outcome</div><h2>${p.outcomeTitle}</h2><div class="outcome-grid">${p.outcomes.map(o=>`<div class="outcome-item"><strong>${o[0]}</strong>${o[1]}</div>`).join('')}</div>${p.quote?`<div class="case-callout">${p.quote}</div>`:''}</div></section><div class="wrap"><nav class="case-nav" aria-label="More projects"><a href="#${prev}"><small>← Previous project</small>${projects[prev].name}</a><a href="#${next}" style="text-align:right"><small>Next project →</small>${projects[next].name}</a></nav></div>`;window.scrollTo({top:0,behavior:'instant'});}
-function showHome(){caseView.classList.remove('visible');home.classList.remove('hidden');document.title='Nicholas Parker — Digital Design & Technology';}
-function route(){const hash=location.hash.replace('#','');if(projects[hash])renderCase(hash);else{showHome();if(hash){setTimeout(()=>{const el=document.getElementById(hash);if(el)el.scrollIntoView({behavior:'smooth'});},30)}}}
-document.querySelectorAll('.project-card').forEach(card=>{const open=()=>location.hash=card.dataset.project;card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
-document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});const f=btn.dataset.filter;document.querySelectorAll('.project-card').forEach(card=>{card.style.display=f==='all'||card.dataset.category===f?'flex':'none'})}));
-const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Close navigation':'Open navigation')});navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-document.getElementById('year').textContent=new Date().getFullYear();window.addEventListener('hashchange',route);if(location.hash)route();
+function escapeHTML(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function sectionMarkup(s){
+  const [label,title,body,extra]=s;
+  let out=`<section class="case-section"><div class="mono">${escapeHTML(label)}</div><div><h2>${escapeHTML(title)}</h2><p>${escapeHTML(body)}</p>`;
+  if(Array.isArray(extra))out+=`<ul>${extra.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ul>`;
+  else if(typeof extra==='string')out+=`<p>${escapeHTML(extra)}</p>`;
+  return out+'</div></section>';
+}
 
-// Refined motion, scroll feedback and accessible project-image viewing.
-(()=>{
- const progress=document.getElementById('scrollProgressBar');
- const header=document.querySelector('.site-header');
- let ticking=false;
- const updateScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight;const pct=max>0?(scrollY/max)*100:0;if(progress)progress.style.width=pct+'%';if(header)header.classList.toggle('scrolled',scrollY>12);ticking=false};
- addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateScroll);ticking=true}},{passive:true});updateScroll();
- // Reveal meaningful sections as they enter the viewport, including generated case-study content.
- const revealTargets=()=>document.querySelectorAll('#homeView .section-head,#homeView .project-card,#homeView .about-copy,#homeView .capability,#homeView .timeline-item,#homeView .education-card,#homeView .contact-panel,.case-section,.outcome-item,.case-gallery,.case-nav').forEach(el=>{if(!el.classList.contains('reveal'))el.classList.add('reveal');if(!el.dataset.revealObserved){el.dataset.revealObserved='1';if('IntersectionObserver'in window)revealObserver.observe(el);else el.classList.add('in')}});
- const revealObserver='IntersectionObserver'in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');revealObserver.unobserve(entry.target)}}),{threshold:.1,rootMargin:'0px 0px -35px 0px'}):null;
- revealTargets();
- const originalRender=window.renderCase;
- // Observe newly inserted case-study content after each route render.
- const caseRoot=document.getElementById('caseContent');
- if(caseRoot&&'MutationObserver'in window)new MutationObserver(()=>revealTargets()).observe(caseRoot,{childList:true,subtree:true});
- // Image preview: click any case-study gallery image or cover; Escape and backdrop close it.
- const box=document.getElementById('lightbox'),photo=document.getElementById('lightboxImage'),caption=document.getElementById('lightboxCaption'),close=document.getElementById('lightboxClose');let previousFocus=null;
- const closeBox=()=>{if(!box.classList.contains('open'))return;box.classList.remove('open');document.body.classList.remove('lock');photo.src='';if(previousFocus)previousFocus.focus()};
- document.addEventListener('click',e=>{const im=e.target.closest('.case-gallery img,.case-cover');if(!im)return;previousFocus=im;photo.src=im.currentSrc||im.src;photo.alt=im.alt||'Project image';caption.textContent=im.alt||'Project image';box.classList.add('open');document.body.classList.add('lock');close.focus()});
- close.addEventListener('click',closeBox);box.addEventListener('click',e=>{if(e.target===box)closeBox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox();if(e.key==='Tab'&&box.classList.contains('open')){e.preventDefault();close.focus()}});
+function initProtoAndSlider(p){
+  // Interactive Prototype Walkthrough Tabs
+  const tabs=[...document.querySelectorAll('.proto-tab')];
+  const stage=document.getElementById('protoStage');
+  if(tabs.length&&stage&&p.protoSteps){
+    tabs.forEach((t,idx)=>{
+      t.addEventListener('click',()=>{
+        tabs.forEach(x=>x.classList.remove('active'));
+        t.classList.add('active');
+        const step=p.protoSteps[idx];
+        stage.innerHTML=`
+          <div>
+            <h4>${escapeHTML(step.title)}</h4>
+            <p>${escapeHTML(step.desc)}</p>
+          </div>
+          <div>
+            <div class="proto-stat">✓ ${escapeHTML(step.metric)}</div>
+          </div>`;
+      });
+    });
+  }
 
- // A restrained pointer-following glow adds depth without replacing native cursor behavior.
- const heroVisual=document.querySelector('.hero-visual');
- if(heroVisual&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){heroVisual.addEventListener('pointermove',e=>{const r=heroVisual.getBoundingClientRect();heroVisual.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');heroVisual.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')});heroVisual.addEventListener('pointerleave',()=>{heroVisual.style.removeProperty('--mx');heroVisual.style.removeProperty('--my')})}
- // Make project tiles announce their interaction to assistive technology.
- document.querySelectorAll('.project-card').forEach(card=>{card.setAttribute('role','link');card.setAttribute('aria-label','Open '+(card.querySelector('.project-title')?.textContent||'project')+' case study');});
- // Smoothly reset the reading indicator when navigating between case studies.
- addEventListener('hashchange',()=>{if(progress)progress.style.width='0%';setTimeout(updateScroll,80)});
-})();
+  // Image Gallery Slider
+  const track=document.getElementById('sliderTrack');
+  if(!track)return;
+  const slides=[...track.querySelectorAll('.slider-slide')];
+  const dots=[...document.querySelectorAll('.slider-dot')];
+  const prevBtn=document.getElementById('slidePrev');
+  const nextBtn=document.getElementById('slideNext');
+  let activeIdx=0;
 
+  function goTo(i){
+    activeIdx=Math.max(0,Math.min(slides.length-1,i));
+    slides[activeIdx].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});
+    dots.forEach((d,idx)=>d.classList.toggle('active',idx===activeIdx));
+  }
+  prevBtn?.addEventListener('click',()=>goTo(activeIdx-1));
+  nextBtn?.addEventListener('click',()=>goTo(activeIdx+1));
+  dots.forEach((d,idx)=>d.addEventListener('click',()=>goTo(idx)));
+  track.addEventListener('scroll',()=>{
+    const idx=Math.round(track.scrollLeft/(slides[0]?.offsetWidth||1));
+    if(idx!==activeIdx&&dots[idx]){
+      activeIdx=idx;
+      dots.forEach((d,i)=>d.classList.toggle('active',i===activeIdx));
+    }
+  },{passive:true});
+}
+
+function renderCase(key){
+  const p=projects[key];if(!p)return;
+  const keys=Object.keys(projects),idx=keys.indexOf(key),prev=keys[(idx-1+keys.length)%keys.length],next=keys[(idx+1)%keys.length];
+  home.classList.add('hidden');
+  caseView.classList.add('visible');
+  document.title=p.name+' — Nicholas Parker';
+
+  const heroMedia=p.customHero
+    ? `<div class="wrap"><div class="ohana-canvas" style="border-radius:23px;min-height:320px;box-shadow:0 25px 75px rgba(30,62,120,.14)">
+        <div class="ohana-top" style="margin-top:0"><span class="ohana-tag">SHIPPED PRODUCTION SYSTEM · 300+ SCREENS</span><span class="ohana-tag">OHANA PLATFORM</span></div>
+        <div class="ohana-grid-ui" style="grid-template-columns:repeat(4,1fr);margin:24px 0">
+          <div class="ohana-tile"><strong>300+</strong><span>Production Screens</span></div>
+          <div class="ohana-tile"><strong>42%</strong><span>Faster Task Flows</span></div>
+          <div class="ohana-tile"><strong>WCAG AA</strong><span>Tokenized System</span></div>
+          <div class="ohana-tile"><strong>100%</strong><span>Executive Sign-Off</span></div>
+        </div>
+        <div class="ohana-flow">System Architecture: Discovery &amp; Audits → Information Architecture → Tokenized Library → Usability Validation</div>
+       </div></div>`
+    : `<div class="wrap"><img class="case-cover" src="${CDN+p.hero}" alt="${escapeHTML(p.name)} cover visual" role="button" tabindex="0"></div>`;
+
+  const galleryHTML=p.images.length
+    ? `<div class="slider-wrap">
+        <div class="slider-head">
+          <span class="mono">Interface Screens (Click any screen to zoom)</span>
+          <div class="slider-controls">
+            <button class="slider-btn" id="slidePrev" type="button" aria-label="Previous screen">←</button>
+            <button class="slider-btn" id="slideNext" type="button" aria-label="Next screen">→</button>
+          </div>
+        </div>
+        <div class="slider-track" id="sliderTrack">
+          ${p.images.map((src,i)=>`<div class="slider-slide"><img src="${CDN+src}" alt="${escapeHTML(p.name)} screen ${i+1}" loading="lazy" role="button" tabindex="0"></div>`).join('')}
+        </div>
+        <div class="slider-dots">
+          ${p.images.map((_,i)=>`<button class="slider-dot ${i===0?'active':''}" type="button" aria-label="Go to slide ${i+1}"></button>`).join('')}
+        </div>
+      </div>`
+    : '';
+
+  caseContent.innerHTML=`
+    <section class="wrap case-hero">
+      <div>
+        <div class="eyebrow">Case Study · 0${idx+1} of 0${keys.length}</div>
+        <h1>${escapeHTML(p.name)}</h1>
+        <p class="case-subtitle">${escapeHTML(p.subtitle)}</p>
+      </div>
+      <div class="case-meta">
+        <div><span class="mono">Role</span><strong>${escapeHTML(p.role)}</strong></div>
+        <div><span class="mono">Focus Areas</span><strong>${escapeHTML(p.focus)}</strong></div>
+      </div>
+    </section>
+    ${heroMedia}
+    <section class="case-body">
+      <div class="case-content">
+        <div class="case-reading"><span>Case Study Breakdown</span><span>Problem · Architecture · Trade-offs · Validation</span></div>
+
+        <!-- System Flow & Before/After Process Artifacts -->
+        <section class="case-section">
+          <div class="mono">Process &amp; Flow</div>
+          <div>
+            <h2>System architecture &amp; transformation</h2>
+            <div class="flow-strip">
+              ${p.flow.map((step,i)=>`<span class="flow-step">${escapeHTML(step)}</span>${i<p.flow.length-1?'<span class="flow-arrow">→</span>':''}`).join('')}
+            </div>
+            <div class="artifact-grid">
+              <div class="artifact-box before">
+                <span class="artifact-label">Before</span>
+                <h4>${escapeHTML(p.beforeAfter.beforeTitle)}</h4>
+                <p>${escapeHTML(p.beforeAfter.beforeDesc)}</p>
+              </div>
+              <div class="artifact-box after">
+                <span class="artifact-label">After</span>
+                <h4>${escapeHTML(p.beforeAfter.afterTitle)}</h4>
+                <p>${escapeHTML(p.beforeAfter.afterDesc)}</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        ${p.sections.map(sectionMarkup).join('')}
+
+        <!-- Interactive Decision & Prototype Walkthrough -->
+        <div class="proto-box">
+          <div class="proto-head">
+            <span class="mono">Interactive Walkthrough · Click stages to inspect decisions</span>
+            <div class="proto-tabs">
+              ${p.protoSteps.map((st,i)=>`<button class="proto-tab ${i===0?'active':''}" type="button">${escapeHTML(st.label)}</button>`).join('')}
+            </div>
+          </div>
+          <div class="proto-stage" id="protoStage">
+            <div>
+              <h4>${escapeHTML(p.protoSteps[0].title)}</h4>
+              <p>${escapeHTML(p.protoSteps[0].desc)}</p>
+            </div>
+            <div>
+              <div class="proto-stat">✓ ${escapeHTML(p.protoSteps[0].metric)}</div>
+            </div>
+          </div>
+        </div>
+
+        ${galleryHTML}
+
+        <section class="case-section">
+          <div class="mono">Key Takeaway</div>
+          <div><h2>What this reinforced</h2><p>${escapeHTML(p.learning)}</p></div>
+        </section>
+      </div>
+    </section>
+    <section class="case-outcome">
+      <div class="wrap outcome-inner">
+        <div class="eyebrow">Validated Outcomes</div>
+        <h2>${escapeHTML(p.outcomeTitle)}</h2>
+        <div class="outcome-grid">${p.outcomes.map(o=>`<div class="outcome-item"><strong>${escapeHTML(o[0])}</strong>${escapeHTML(o[1])}</div>`).join('')}</div>
+        ${p.quote?`<div class="case-callout">${escapeHTML(p.quote)}</div>`:''}
+      </div>
+    </section>
+    <div class="wrap">
+      <nav class="case-nav" aria-label="More projects">
+        <a href="#${prev}"><small>← Previous Case Study</small>${escapeHTML(projects[prev].name)}</a>
+        <a href="#${next}" style="text-align:right"><small>Next Case Study →</small>${escapeHTML(projects[next].name)}</a>
+      </nav>
+    </div>`;
+  window.scrollTo({top:0,behavior:'auto'});
+  initProtoAndSlider(p);
+}
+
+function showHome(){
+  caseView.classList.remove('visible');
+  home.classList.remove('hidden');
+  document.title='Nicholas Parker — Product Designer';
+}
+function route(){
+  const hash=location.hash.slice(1);
+  if(projects[hash])renderCase(hash);
+  else{
+    showHome();
+    if(hash)setTimeout(()=>document.getElementById(hash)?.scrollIntoView({behavior:'smooth'}),30);
+  }
+}
+
+// Card Clicks & Navigation
+document.querySelectorAll('.project-card').forEach(card=>{
+  const open=()=>location.hash=card.dataset.project;
+  card.addEventListener('click',open);
+  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+});
+
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+function setMenu(open){
+  navLinks.classList.toggle('open',open);
+  menuBtn.setAttribute('aria-expanded',String(open));
+}
+menuBtn.addEventListener('click',()=>setMenu(!navLinks.classList.contains('open')));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+
+// Scroll Progress & Back to Top
+const progress=document.getElementById('progressBar'),header=document.querySelector('.header'),backTop=document.getElementById('backTop');
+addEventListener('scroll',()=>{
+  const max=document.documentElement.scrollHeight-innerHeight;
+  progress.style.width=(max>0?scrollY/max*100:0)+'%';
+  header.classList.toggle('scrolled',scrollY>10);
+  backTop.classList.toggle('visible',scrollY>500);
+},{passive:true});
+backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// Reveal Observer
+const revealObserver='IntersectionObserver'in window?new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');revealObserver.unobserve(e.target)}
+}),{threshold:.1}):null;
+document.querySelectorAll('.reveal').forEach(el=>revealObserver?revealObserver.observe(el):el.classList.add('in'));
+
+// Lightbox
+const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage'),lightboxCaption=document.getElementById('lightboxCaption'),lightboxClose=document.getElementById('lightboxClose');
+function closeLightbox(){lightbox.classList.remove('open');document.body.classList.remove('lock');lightboxImage.src=''}
+function openLightbox(img){lightboxImage.src=img.currentSrc||img.src;lightboxImage.alt=img.alt;lightboxCaption.textContent=img.alt;lightbox.classList.add('open');document.body.classList.add('lock');lightboxClose.focus()}
+document.addEventListener('click',e=>{const img=e.target.closest('.case-cover,.slider-slide img');if(img)openLightbox(img)});
+lightboxClose.addEventListener('click',closeLightbox);
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+
+// Copy Email Toast
+const toastEl=document.getElementById('toast');let toastTimer;
+function showToast(msg){toastEl.textContent=msg;toastEl.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2500)}
+document.getElementById('copyEmailBtn')?.addEventListener('click',async()=>{
+  try{
+    await navigator.clipboard.writeText('nparkerdesigner@gmail.com');
+    showToast('Copied nparkerdesigner@gmail.com to clipboard');
+  }catch(_){
+    showToast('Email: nparkerdesigner@gmail.com');
+  }
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();
+addEventListener('hashchange',route);
+if(location.hash)route();
 </script>
 </body>
 </html>
