@@ -33,8 +33,8 @@ img{display:block;max-width:100%}
 .header.scrolled{background:rgba(248,250,255,.96);box-shadow:0 8px 30px rgba(22,47,91,.06)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0}
-.brand-mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#0b57d0;box-shadow:0 6px 18px rgba(11,87,208,.22);flex-shrink:0;overflow:hidden}
-.brand-mark svg{width:38px;height:38px;display:block}
+.brand-mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 6px 18px rgba(11,87,208,.16);flex-shrink:0;overflow:hidden}
+.brand-mark img,.brand-image{width:100%;height:100%;object-fit:cover;display:block}
 .brand-word{font:800 15px/1 Manrope,sans-serif;letter-spacing:-.04em;color:var(--ink);white-space:nowrap}
 .brand-word span{color:#0b57d0}
 .nav-links{display:flex;align-items:center;gap:34px}
@@ -226,7 +226,6 @@ img{display:block;max-width:100%}
   :root{--nav:64px}
   .wrap{width:calc(100% - 32px)}
   .brand-mark{width:34px;height:34px}
-  .brand-mark svg{width:34px;height:34px}
   .brand-word{font-size:14px}
   .nav-links{display:none;position:absolute;top:64px;left:0;right:0;padding:14px 18px 20px;background:rgba(248,251,255,.98);backdrop-filter:blur(22px);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
   .nav-links.open{display:flex}
@@ -313,11 +312,7 @@ img{display:block;max-width:100%}
   <div class="wrap nav">
     <a href="#home" class="brand" aria-label="NParkerDesigner home">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 100 100" fill="none">
-          <circle cx="50" cy="50" r="50" fill="#0b57d0"/>
-          <path d="M27 78V32c0-5 7-6 10-1l21 26V24c0-3 3-4 6-4 17 0 25 14 25 32 0 18-9 30-26 30-7 0-12-3-16-8v14c0 4-4 6-7 6-4 0-7-2-7-6V78Zm20-34v29c6 5 12 7 19 7 10 0 15-8 15-21 0-13-5-22-15-22-3 0-4 2-4 5v33c0 3-2 5-5 5-3 0-5-2-5-5V49L37 37v41c0 4-3 6-7 6s-7-2-7-6V32c0-4 3-6 7-6 3 0 5 1 7 4l10 14Z" fill="#fff"/>
-          <path d="M37 46v32c0 4-3 6-7 6s-7-2-7-6V32c0-4 3-6 7-6 4 0 7 2 7 6l20 25V24c0-4 3-6 7-6 17 0 26 14 26 32 0 18-10 30-27 30-8 0-14-3-19-9l6-6c4 4 8 6 13 6 11 0 18-9 18-21 0-13-6-23-17-23v39c0 4-3 6-7 6s-7-2-7-6V46Z" fill="#fff"/>
-        </svg>
+        <img class="brand-image" src="https://drive.google.com/thumbnail?id=18TVuB1Bv8Uu4mJhcOYRUoKQaBmbjbORl&sz=w600" alt="NParkerDesigner logo" width="38" height="38" decoding="async">
       </span>
       <span class="brand-word">NParker<span>Designer</span></span>
     </a>
